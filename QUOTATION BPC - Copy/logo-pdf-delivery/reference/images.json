@@ -1,0 +1,90 @@
+[
+  {
+    "page": 1,
+    "name": "/Image28",
+    "id": 28,
+    "width": 169,
+    "height": 148,
+    "filter": "/DCTDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 6168
+  },
+  {
+    "page": 1,
+    "name": "/Image29",
+    "id": 29,
+    "width": 157,
+    "height": 154,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 72534
+  },
+  {
+    "page": 1,
+    "name": "/Image31",
+    "id": 31,
+    "width": 337,
+    "height": 103,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 104133
+  },
+  {
+    "page": 1,
+    "name": "/Image33",
+    "id": 33,
+    "width": 323,
+    "height": 89,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 86241
+  },
+  {
+    "page": 1,
+    "name": "/Image35",
+    "id": 35,
+    "width": 673,
+    "height": 159,
+    "filter": "/DCTDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 23641
+  },
+  {
+    "page": 2,
+    "name": "/Image42",
+    "id": 42,
+    "width": 91,
+    "height": 158,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 43134
+  },
+  {
+    "page": 2,
+    "name": "/Image44",
+    "id": 44,
+    "width": 137,
+    "height": 202,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 83022
+  },
+  {
+    "page": 2,
+    "name": "/Image46",
+    "id": 46,
+    "width": 92,
+    "height": 155,
+    "filter": "/FlateDecode",
+    "color": "/DeviceRGB",
+    "bpc": 8,
+    "length": 42780
+  }
+]

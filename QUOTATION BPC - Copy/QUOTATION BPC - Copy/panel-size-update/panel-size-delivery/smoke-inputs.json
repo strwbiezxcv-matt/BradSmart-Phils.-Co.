@@ -1,0 +1,22 @@
+[
+  {
+    "id": "BRADSMART|PANELBOARD|15A-100A|230V|C1|NEMA 12|empty|standard",
+    "input": {
+      "profile": "BRADSMART",
+      "panelType": "PANELBOARD",
+      "name": "LP",
+      "rating": "15A-100A",
+      "nema": "NEMA 12",
+      "voltage": "230V",
+      "cubicles": 1,
+      "plate": "",
+      "build": "",
+      "metering": false,
+      "ct": "CT 50/5A",
+      "pilot": false,
+      "extras": 0,
+      "main": null,
+      "branches": []
+    }
+  }
+]

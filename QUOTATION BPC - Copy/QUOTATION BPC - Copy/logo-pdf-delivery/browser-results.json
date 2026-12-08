@@ -1,0 +1,27 @@
+{
+  "browser": "Edge",
+  "widths": [
+    360,
+    768,
+    1440
+  ],
+  "logoDimensions": [
+    600,
+    73
+  ],
+  "wordmarkOnly": true,
+  "mobileDrawerAndEscape": true,
+  "desktopCollapse": true,
+  "noHorizontalOverflow": true,
+  "offlineReload": true,
+  "cached": {
+    "name": "bradsmart-v14-quotation-revisions",
+    "svg": true,
+    "script": true
+  },
+  "onlineAndOfflinePrint": true,
+  "savedUnitPrice": 8265,
+  "savedTotal": 16530,
+  "printRepricing": false,
+  "consoleErrors": 0
+}

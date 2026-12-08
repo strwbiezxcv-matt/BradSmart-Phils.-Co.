@@ -1,0 +1,2171 @@
+{
+ "_about": "Reference values recalculated from playground_sample.xlsx (sheet BRADSMART) with LibreOffice. Product type PANELBOARD, system voltage 230V, plate = the sheet default for the rating. These are the numbers the app must reproduce. Final price = selling_price_rounded.",
+ "screenshot_cases": [
+  {
+   "name": "15A-100A NEMA 12, 1 cubicle, main + 3 branches, branch quantities [0, 0, 0]",
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "model": "EZC100F3100",
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 2633.69,
+     "busbar": 1.16,
+     "lugs": 546
+    },
+    "branches": [
+     {
+      "model": "EZ9F56150",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.7,
+      "lugs": 0,
+      "qty": 0
+     },
+     {
+      "model": "EZ9F56140",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.46,
+      "lugs": 0,
+      "qty": 0
+     },
+     {
+      "model": "EZ9F56132",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 123.624,
+      "busbar": 0.35,
+      "lugs": 0,
+      "qty": 0
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 480.0,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 1297500.0,
+    "materials_plate": 1030.8342851384036,
+    "fabrication_total": 4332.204,
+    "fabrication_plus_materials": 5363.038285138404,
+    "breakers_total": 2633.69,
+    "lugs_total": 546.0,
+    "busbar_total": 696.0,
+    "labor": 2423.6153140553615,
+    "markup": 1385.8092427707606,
+    "total_before_divisors": 13048.152841964526,
+    "selling_before_rounding": 24853.624460884814,
+    "selling_price_rounded": 24855.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "name": "15A-100A NEMA 12, 1 cubicle, main + 3 branches, branch quantities [1, 1, 1]",
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "model": "EZC100F3100",
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 2633.69,
+     "busbar": 1.16,
+     "lugs": 546
+    },
+    "branches": [
+     {
+      "model": "EZ9F56150",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.7,
+      "lugs": 0,
+      "qty": 1
+     },
+     {
+      "model": "EZ9F56140",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.46,
+      "lugs": 0,
+      "qty": 1
+     },
+     {
+      "model": "EZ9F56132",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 123.624,
+      "busbar": 0.35,
+      "lugs": 0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 534.0,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 1427100.0,
+    "materials_plate": 1133.7985420585865,
+    "fabrication_total": 4576.94064,
+    "fabrication_plus_materials": 5710.739182058586,
+    "breakers_total": 3065.5256,
+    "lugs_total": 546.0,
+    "busbar_total": 1110.42,
+    "labor": 2728.4636728234345,
+    "markup": 1564.902717308788,
+    "total_before_divisors": 14726.051172190808,
+    "selling_before_rounding": 28049.621280363444,
+    "selling_price_rounded": 28050.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "name": "15A-100A NEMA 12, 1 cubicle, main + 3 branches, branch quantities [5, 5, 6]",
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "model": "EZC100F3100",
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 2633.69,
+     "busbar": 1.16,
+     "lugs": 546
+    },
+    "branches": [
+     {
+      "model": "EZ9F56150",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.7,
+      "lugs": 0,
+      "qty": 5
+     },
+     {
+      "model": "EZ9F56140",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.46,
+      "lugs": 0,
+      "qty": 5
+     },
+     {
+      "model": "EZ9F56132",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 123.624,
+      "busbar": 0.35,
+      "lugs": 0,
+      "qty": 6
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 768.0,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 1988700.0,
+    "materials_plate": 1579.9769887127115,
+    "fabrication_total": 5637.46608,
+    "fabrication_plus_materials": 7217.4430687127115,
+    "breakers_total": 4916.491999999999,
+    "lugs_total": 546.0,
+    "busbar_total": 2883.24,
+    "labor": 4040.2732274850846,
+    "markup": 2334.4762603069066,
+    "total_before_divisors": 21937.924556504702,
+    "selling_before_rounding": 41786.52296477087,
+    "selling_price_rounded": 41790.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "name": "15A-100A NEMA 12, 1 cubicle, main + 3 branches, branch quantities [10, 10, 10]",
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "model": "EZC100F3100",
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 2633.69,
+     "busbar": 1.16,
+     "lugs": 546
+    },
+    "branches": [
+     {
+      "model": "EZ9F56150",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.7,
+      "lugs": 0,
+      "qty": 10
+     },
+     {
+      "model": "EZ9F56140",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 154.1058,
+      "busbar": 0.46,
+      "lugs": 0,
+      "qty": 10
+     },
+     {
+      "model": "EZ9F56132",
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 123.624,
+      "busbar": 0.35,
+      "lugs": 0,
+      "qty": 10
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1020.0,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 2593500.0,
+    "materials_plate": 2060.476854340231,
+    "fabrication_total": 6779.5704,
+    "fabrication_plus_materials": 8840.04725434023,
+    "breakers_total": 6952.046,
+    "lugs_total": 546.0,
+    "busbar_total": 4840.2,
+    "labor": 5472.098901736092,
+    "markup": 3176.7439881510345,
+    "total_before_divisors": 29827.136144227356,
+    "selling_before_rounding": 56813.59265567116,
+    "selling_price_rounded": 56815.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  }
+ ],
+ "rating_sweep": [
+  {
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 646.5,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 1697100.0,
+    "materials_plate": 1348.3074106423005,
+    "fabrication_total": 4951.28864,
+    "fabrication_plus_materials": 6299.5960506423,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 2869.5,
+    "labor": 3667.63842025692,
+    "markup": 2699.864407596345,
+    "total_before_divisors": 24366.598878495566,
+    "selling_before_rounding": 46412.56929237251,
+    "selling_price_rounded": 46415.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 646.5,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 1697100.0,
+    "materials_plate": 2696.614821284601,
+    "fabrication_total": 13542.57728,
+    "fabrication_plus_materials": 16239.1921012846,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 2869.5,
+    "labor": 7643.47684051384,
+    "markup": 4190.803815192689,
+    "total_before_divisors": 39772.97275699113,
+    "selling_before_rounding": 75758.04334664976,
+    "selling_price_rounded": 75760.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 646.5,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 2054600.0,
+    "materials_plate": 1632.3330421929588,
+    "fabrication_total": 5394.01664,
+    "fabrication_plus_materials": 7026.349682192958,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 2869.5,
+    "labor": 3958.3398728771836,
+    "markup": 2808.877452328944,
+    "total_before_divisors": 25493.067007399084,
+    "selling_before_rounding": 48558.22287123635,
+    "selling_price_rounded": 48560.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "15A-100A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 646.5,
+    "width_mm": 485.0,
+    "depth_mm": 150.0,
+    "total_area_mm2": 2054600.0,
+    "materials_plate": 3264.6660843859177,
+    "fabrication_total": 14428.03328,
+    "fabrication_plus_materials": 17692.699364385917,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 2869.5,
+    "labor": 8224.879745754368,
+    "markup": 4408.829904657888,
+    "total_before_divisors": 42025.90901479818,
+    "selling_before_rounding": 80049.35050437748,
+    "selling_price_rounded": 80050.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "125A-250A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 676.5,
+    "width_mm": 485.0,
+    "depth_mm": 155.0,
+    "total_area_mm2": 1780715.0,
+    "materials_plate": 1414.7376293335124,
+    "fabrication_total": 5096.837456,
+    "fabrication_plus_materials": 6511.575085333512,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3519.5000000000005,
+    "labor": 4012.430034133405,
+    "markup": 2829.1612628000266,
+    "total_before_divisors": 25702.666382266943,
+    "selling_before_rounding": 48957.45977574656,
+    "selling_price_rounded": 48960.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "125A-250A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 676.5,
+    "width_mm": 485.0,
+    "depth_mm": 155.0,
+    "total_area_mm2": 1780715.0,
+    "materials_plate": 2829.4752586670247,
+    "fabrication_total": 13833.674912,
+    "fabrication_plus_materials": 16663.150170667024,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3519.5000000000005,
+    "labor": 8073.06006826681,
+    "markup": 4351.897525600053,
+    "total_before_divisors": 41437.60776453389,
+    "selling_before_rounding": 78928.77669435026,
+    "selling_price_rounded": 78930.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "125A-250A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 676.5,
+    "width_mm": 485.0,
+    "depth_mm": 155.0,
+    "total_area_mm2": 2138215.0,
+    "materials_plate": 1698.763260884171,
+    "fabrication_total": 5539.565456,
+    "fabrication_plus_materials": 7238.328716884171,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3519.5000000000005,
+    "labor": 4303.1314867536685,
+    "markup": 2938.174307532626,
+    "total_before_divisors": 26829.134511170465,
+    "selling_before_rounding": 51103.11335461041,
+    "selling_price_rounded": 51105.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "125A-250A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 676.5,
+    "width_mm": 485.0,
+    "depth_mm": 155.0,
+    "total_area_mm2": 2138215.0,
+    "materials_plate": 3397.526521768342,
+    "fabrication_total": 14719.130912,
+    "fabrication_plus_materials": 18116.65743376834,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3519.5000000000005,
+    "labor": 8654.462973507338,
+    "markup": 4569.923615065251,
+    "total_before_divisors": 43690.54402234093,
+    "selling_before_rounding": 83220.08385207797,
+    "selling_price_rounded": 83225.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "300A-400A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 746.5,
+    "width_mm": 645.0,
+    "depth_mm": 165.0,
+    "total_area_mm2": 2504605.0,
+    "materials_plate": 1989.851795552271,
+    "fabrication_total": 6155.302832,
+    "fabrication_plus_materials": 8145.154627552271,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 4854.661851020908,
+    "markup": 3144.9981941328406,
+    "total_before_divisors": 28966.31467270602,
+    "selling_before_rounding": 55173.93270991623,
+    "selling_price_rounded": 55175.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "300A-400A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 746.5,
+    "width_mm": 645.0,
+    "depth_mm": 165.0,
+    "total_area_mm2": 2504605.0,
+    "materials_plate": 3979.703591104542,
+    "fabrication_total": 15950.605664,
+    "fabrication_plus_materials": 19930.30925510454,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 9568.723702041816,
+    "markup": 4912.771388265681,
+    "total_before_divisors": 47233.30434541204,
+    "selling_before_rounding": 89968.1987531658,
+    "selling_price_rounded": 89970.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "300A-400A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 746.5,
+    "width_mm": 645.0,
+    "depth_mm": 165.0,
+    "total_area_mm2": 3079705.0,
+    "materials_plate": 2446.755685635582,
+    "fabrication_total": 6867.5066719999995,
+    "fabrication_plus_materials": 9314.262357635582,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 5322.304943054233,
+    "markup": 3320.3643536453374,
+    "total_before_divisors": 30778.431654335156,
+    "selling_before_rounding": 58625.58410349554,
+    "selling_price_rounded": 58630.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "300A-400A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 746.5,
+    "width_mm": 645.0,
+    "depth_mm": 165.0,
+    "total_area_mm2": 3079705.0,
+    "materials_plate": 4893.511371271164,
+    "fabrication_total": 17375.013344,
+    "fabrication_plus_materials": 22268.524715271164,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 10504.009886108466,
+    "markup": 5263.503707290674,
+    "total_before_divisors": 50857.53830867031,
+    "selling_before_rounding": 96871.50154032439,
+    "selling_price_rounded": 96875.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "500A-600A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 816.5,
+    "width_mm": 745.0,
+    "depth_mm": 185.0,
+    "total_area_mm2": 3141565.0,
+    "materials_plate": 2495.902050859984,
+    "fabrication_total": 7082.114096,
+    "fabrication_plus_materials": 9578.016146859984,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 5427.806458743994,
+    "markup": 3359.927422028997,
+    "total_before_divisors": 31187.250027632974,
+    "selling_before_rounding": 59404.28576691995,
+    "selling_price_rounded": 59405.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "500A-600A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 816.5,
+    "width_mm": 745.0,
+    "depth_mm": 185.0,
+    "total_area_mm2": 3141565.0,
+    "materials_plate": 4991.804101719968,
+    "fabrication_total": 17804.228192,
+    "fabrication_plus_materials": 22796.032293719967,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 10715.012917487988,
+    "markup": 5342.629844057995,
+    "total_before_divisors": 51675.17505526594,
+    "selling_before_rounding": 98428.90486717323,
+    "selling_price_rounded": 98430.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "500A-600A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 816.5,
+    "width_mm": 745.0,
+    "depth_mm": 185.0,
+    "total_area_mm2": 3878665.0,
+    "materials_plate": 3081.5112620935233,
+    "fabrication_total": 7994.938736,
+    "fabrication_plus_materials": 11076.449998093523,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 6027.17999923741,
+    "markup": 3584.6924997140286,
+    "total_before_divisors": 33509.82249704496,
+    "selling_before_rounding": 63828.23332770469,
+    "selling_price_rounded": 63830.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "500A-600A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 130,
+     "w": 75,
+     "d": 60,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 816.5,
+    "width_mm": 745.0,
+    "depth_mm": 185.0,
+    "total_area_mm2": 3878665.0,
+    "materials_plate": 6163.022524187047,
+    "fabrication_total": 19629.877472,
+    "fabrication_plus_materials": 25792.899996187047,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 3991.5,
+    "labor": 11913.75999847482,
+    "markup": 5792.159999428057,
+    "total_before_divisors": 56320.31999408992,
+    "selling_before_rounding": 107276.79998874271,
+    "selling_price_rounded": 107280.0,
+    "plate": "G.I.  ( ga # 16 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "700A-1600A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1366.5,
+    "width_mm": 980.0,
+    "depth_mm": 870.0,
+    "total_area_mm2": 9658230.0,
+    "materials_plate": 10155.287523515184,
+    "fabrication_total": 20827.409536703035,
+    "fabrication_plus_materials": 30982.69706021822,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 5199.0,
+    "labor": 14472.678824087288,
+    "markup": 6751.754559032732,
+    "total_before_divisors": 66236.13044333825,
+    "selling_before_rounding": 126164.05798731097,
+    "selling_price_rounded": 126165.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "700A-1600A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1366.5,
+    "width_mm": 980.0,
+    "depth_mm": 870.0,
+    "total_area_mm2": 9658230.0,
+    "materials_plate": 20310.57504703037,
+    "fabrication_total": 51916.93408281215,
+    "fabrication_plus_materials": 72227.50912984251,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 5199.0,
+    "labor": 30970.603651937006,
+    "markup": 12938.476369476377,
+    "total_before_divisors": 130165.5891512559,
+    "selling_before_rounding": 247934.45552620172,
+    "selling_price_rounded": 247935.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "700A-1600A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1366.5,
+    "width_mm": 980.0,
+    "depth_mm": 870.0,
+    "total_area_mm2": 10854755.0,
+    "materials_plate": 11413.391275866703,
+    "fabrication_total": 22560.806847173342,
+    "fabrication_plus_materials": 33974.19812304004,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 5199.0,
+    "labor": 15669.279249216017,
+    "markup": 7200.479718456007,
+    "total_before_divisors": 70872.95709071207,
+    "selling_before_rounding": 134996.10874421347,
+    "selling_price_rounded": 135000.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "700A-1600A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1366.5,
+    "width_mm": 980.0,
+    "depth_mm": 870.0,
+    "total_area_mm2": 10854755.0,
+    "materials_plate": 22826.782551733406,
+    "fabrication_total": 55886.97020469337,
+    "fabrication_plus_materials": 78713.75275642678,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 5199.0,
+    "labor": 33565.10110257071,
+    "markup": 13911.412913464017,
+    "total_before_divisors": 140219.2667724615,
+    "selling_before_rounding": 267084.31766183145,
+    "selling_price_rounded": 267085.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "2000A-3200A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1733.0,
+    "width_mm": 860.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 12047120.0,
+    "materials_plate": 12667.120935232466,
+    "fabrication_total": 25153.277595046493,
+    "fabrication_plus_materials": 37820.39853027896,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 20287.759412111584,
+    "markup": 8932.409779541844,
+    "total_before_divisors": 88769.56772193238,
+    "selling_before_rounding": 169084.89089891882,
+    "selling_price_rounded": 169085.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "2000A-3200A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1733.0,
+    "width_mm": 860.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 12047120.0,
+    "materials_plate": 25334.24187046493,
+    "fabrication_total": 61573.403564185974,
+    "fabrication_plus_materials": 86907.64543465091,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 39922.65817386037,
+    "markup": 16295.496815197637,
+    "total_before_divisors": 164854.80042370892,
+    "selling_before_rounding": 314009.1436642075,
+    "selling_price_rounded": 314010.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "2000A-3200A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1733.0,
+    "width_mm": 860.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 12995245.0,
+    "materials_plate": 13664.040866030638,
+    "fabrication_total": 26526.81958120613,
+    "fabrication_plus_materials": 40190.86044723677,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 21235.94417889471,
+    "markup": 9287.979067085516,
+    "total_before_divisors": 92443.783693217,
+    "selling_before_rounding": 176083.39751088954,
+    "selling_price_rounded": 176085.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "2000A-3200A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1733.0,
+    "width_mm": 860.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 12995245.0,
+    "materials_plate": 27328.081732061277,
+    "fabrication_total": 64719.25550882451,
+    "fabrication_plus_materials": 92047.3372408858,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 41978.53489635432,
+    "markup": 17066.45058613287,
+    "total_before_divisors": 172821.322723373,
+    "selling_before_rounding": 329183.4718540439,
+    "selling_price_rounded": 329185.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "4000A-6000A",
+    "nema": "NEMA 12",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1833.0,
+    "width_mm": 960.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 13588320.0,
+    "materials_plate": 14287.638269282452,
+    "fabrication_total": 27566.00314185649,
+    "fabrication_plus_materials": 41853.641411138946,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 21901.05656445558,
+    "markup": 9537.39621167084,
+    "total_before_divisors": 95021.09418726536,
+    "selling_before_rounding": 180992.56035669593,
+    "selling_price_rounded": 180995.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "4000A-6000A",
+    "nema": "NEMA 12",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1833.0,
+    "width_mm": 960.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 13588320.0,
+    "materials_plate": 28575.276538564904,
+    "fabrication_total": 67047.06159142597,
+    "fabrication_plus_materials": 95622.33812999088,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 43408.535251996356,
+    "markup": 17602.700719498633,
+    "total_before_divisors": 178362.57410148586,
+    "selling_before_rounding": 339738.23638378264,
+    "selling_price_rounded": 339740.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "4000A-6000A",
+    "nema": "NEMA 3R",
+    "cubicles": 1,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1833.0,
+    "width_mm": 960.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 14741445.0,
+    "materials_plate": 15500.108455388337,
+    "fabrication_total": 29236.527179077668,
+    "fabrication_plus_materials": 44736.635634466,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 23054.254253786403,
+    "markup": 9969.8453451699,
+    "total_before_divisors": 99489.73523342231,
+    "selling_before_rounding": 189504.25758747107,
+    "selling_price_rounded": 189505.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  },
+  {
+   "input": {
+    "rating": "4000A-6000A",
+    "nema": "NEMA 3R",
+    "cubicles": 2,
+    "voltage": "230V",
+    "main": {
+     "pole": 3,
+     "h": 300,
+     "w": 210,
+     "d": 170,
+     "net": 5000.0,
+     "busbar": 1.0,
+     "lugs": 500.0
+    },
+    "branches": [
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.7,
+      "lugs": 20.0,
+      "qty": 2
+     },
+     {
+      "pole": 3,
+      "h": 130,
+      "w": 75,
+      "d": 60,
+      "net": 900.0,
+      "busbar": 1.1,
+      "lugs": 40.0,
+      "qty": 3
+     },
+     {
+      "pole": 1,
+      "h": 85,
+      "w": 36,
+      "d": 79,
+      "net": 150.0,
+      "busbar": 0.5,
+      "lugs": 20.0,
+      "qty": 1
+     }
+    ]
+   },
+   "workbook": {
+    "height_mm": 1833.0,
+    "width_mm": 960.0,
+    "depth_mm": 1120.0,
+    "total_area_mm2": 14741445.0,
+    "materials_plate": 31000.216910776675,
+    "fabrication_total": 70873.09774031067,
+    "fabrication_plus_materials": 101873.31465108733,
+    "breakers_total": 8150.0,
+    "lugs_total": 680.0,
+    "busbar_total": 12899.0,
+    "labor": 45908.92586043494,
+    "markup": 18540.347197663097,
+    "total_before_divisors": 188051.58770918538,
+    "selling_before_rounding": 358193.5003984484,
+    "selling_price_rounded": 358195.0,
+    "plate": "G.I. ( ga # 14 )"
+   }
+  }
+ ]
+}

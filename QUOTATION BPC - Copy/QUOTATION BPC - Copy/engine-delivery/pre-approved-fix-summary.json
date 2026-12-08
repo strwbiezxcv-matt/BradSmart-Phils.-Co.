@@ -1,0 +1,248 @@
+{
+  "cases": 822,
+  "comparisons": 184062,
+  "mismatches": 40,
+  "worstRelativeDifference": 3967.2144000000003,
+  "firstMismatches": [
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F24",
+      "oracle": 0,
+      "engine": 2973.3984,
+      "diff": 2973.3984
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F36",
+      "oracle": 3774.340768610589,
+      "engine": 6747.739168610589,
+      "diff": 2973.3984000000005
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F38",
+      "oracle": 10630.19269013706,
+      "engine": 13603.59109013706,
+      "diff": 2973.3984
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F39",
+      "oracle": 510.2492491265789,
+      "engine": 652.9723723265789,
+      "diff": 142.72312320000003
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F40",
+      "oracle": 1594.528903520559,
+      "engine": 2040.538663520559,
+      "diff": 446.00976000000014
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F41",
+      "oracle": 12734.970842784198,
+      "engine": 16297.1021259842,
+      "diff": 3562.131283200002
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F42",
+      "oracle": 5457.844646907513,
+      "engine": 6984.472339707516,
+      "diff": 1526.6276928000025
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F43",
+      "oracle": 18192.81548969171,
+      "engine": 23281.574465691716,
+      "diff": 5088.758976000005
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F44",
+      "oracle": 25989.736413845305,
+      "engine": 33259.39209384531,
+      "diff": 7269.6556800000035
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!K12",
+      "oracle": 25990,
+      "engine": 33260,
+      "diff": 7270
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F24",
+      "oracle": 0,
+      "engine": 3967.2144000000003,
+      "diff": 3967.2144000000003
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F36",
+      "oracle": 6097.134540446117,
+      "engine": 10064.348940446118,
+      "diff": 3967.2144000000008
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F38",
+      "oracle": 15244.457168771836,
+      "engine": 19211.67156877184,
+      "diff": 3967.2144000000026
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F39",
+      "oracle": 731.7339441010481,
+      "engine": 922.1602353010483,
+      "diff": 190.42629120000015
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F40",
+      "oracle": 2286.6685753157753,
+      "engine": 2881.7507353157757,
+      "diff": 595.0821600000004
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F41",
+      "oracle": 18262.85968818866,
+      "engine": 23015.582539388663,
+      "diff": 4752.722851200004
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F42",
+      "oracle": 7826.939866366571,
+      "engine": 9863.821088309429,
+      "diff": 2036.8812219428582
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F43",
+      "oracle": 26089.79955455523,
+      "engine": 32879.40362769809,
+      "diff": 6789.604073142862
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!F44",
+      "oracle": 37271.14222079319,
+      "engine": 46970.576610997276,
+      "diff": 9699.434390204086
+    },
+    {
+      "case": "NEMA 4X ( SCREW TYPE COVER )|2200",
+      "field": "amount",
+      "cell": "PULLBOX!K12",
+      "oracle": 37275,
+      "engine": 46975,
+      "diff": 9700
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F24",
+      "oracle": 0,
+      "engine": 2973.3984,
+      "diff": 2973.3984
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F36",
+      "oracle": 4142.340768610589,
+      "engine": 7115.739168610589,
+      "diff": 2973.3984
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F38",
+      "oracle": 10998.19269013706,
+      "engine": 13971.59109013706,
+      "diff": 2973.3984
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F39",
+      "oracle": 527.9132491265789,
+      "engine": 670.6363723265789,
+      "diff": 142.72312320000003
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F40",
+      "oracle": 1649.728903520559,
+      "engine": 2095.738663520559,
+      "diff": 446.0097599999999
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F41",
+      "oracle": 13175.8348427842,
+      "engine": 16737.9661259842,
+      "diff": 3562.1312832000003
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F42",
+      "oracle": 5646.78636119323,
+      "engine": 7173.4140539932305,
+      "diff": 1526.6276928000007
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F43",
+      "oracle": 18822.62120397743,
+      "engine": 23911.38017997743,
+      "diff": 5088.758976000001
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!F44",
+      "oracle": 26889.4588628249,
+      "engine": 34159.1145428249,
+      "diff": 7269.65568
+    },
+    {
+      "case": "NEMA 4X ( HINGED TYPE COVER )|900",
+      "field": "amount",
+      "cell": "PULLBOX!K12",
+      "oracle": 26890,
+      "engine": 34160,
+      "diff": 7270
+    }
+  ]
+}

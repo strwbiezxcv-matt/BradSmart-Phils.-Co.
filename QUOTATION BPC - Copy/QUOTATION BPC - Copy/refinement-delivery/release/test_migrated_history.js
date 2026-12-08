@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawn}=require('node:child_process'),{DatabaseSync}=require('node:sqlite'),assert=require('node:assert/strict');
+const reportFile=path.join(__dirname,'refinement-delivery/migration-checks.json'),report=JSON.parse(fs.readFileSync(reportFile,'utf8'));
+const file=report.migratedExistingCopy;if(!file)throw Error('Run test_migrate.js first to create the isolated existing-database copy.');
+const db=new DatabaseSync(file),rows=db.prepare('SELECT * FROM quotes ORDER BY id').all(),items=db.prepare('SELECT id,quote_id,pos,type,label,qty,input,result,unit_price FROM quote_items ORDER BY id').all();
+const username='migrationqa'+crypto.randomBytes(4).toString('hex'),password=crypto.randomBytes(16).toString('hex'),salt=crypto.randomBytes(16).toString('hex'),hash=salt+':'+crypto.scryptSync(password,salt,64).toString('hex');
+db.prepare("INSERT INTO users(username,role,pw_hash) VALUES(?,'admin',?)").run(username,hash);db.close();
+const server=spawn(process.execPath,[path.join(__dirname,'server.js')],{cwd:__dirname,env:{...process.env,PORT:'0',DB_FILE:file},windowsHide:true});
+(async()=>{
+ const base=await new Promise((resolve,reject)=>{let stdout='',stderr='';const timer=setTimeout(()=>reject(Error('Startup timed out '+stderr)),15000);server.stdout.on('data',d=>{stdout+=d;const m=stdout.match(/Quotation server on (http:\/\/localhost:\d+)/);if(m){clearTimeout(timer);resolve(m[1]);}});server.stderr.on('data',d=>stderr+=d);server.on('error',reject);});
+ const login=await(await fetch(base+'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password})})).json();assert.ok(login.token);
+ for(const original of rows){const response=await fetch(base+'/api/quotes/'+original.id,{headers:{Authorization:'Bearer '+login.token}});assert.equal(response.status,200);const actual=await response.json();assert.equal(actual.total,original.total);assert.equal(actual.engine_version,original.engine_version);const expected=items.filter(i=>i.quote_id===original.id);assert.equal(actual.items.length,expected.length);for(let i=0;i<expected.length;i++){assert.equal(actual.items[i].unit_price,expected[i].unit_price);assert.deepEqual(actual.items[i].input,JSON.parse(expected[i].input));assert.deepEqual(actual.items[i].result,JSON.parse(expected[i].result));}}
+ console.log('PASS: unchanged server opened all '+rows.length+' pre-existing migrated-copy quotes, with identical stored totals, unit prices, inputs and result snapshots.');
+ fs.writeFileSync(path.join(__dirname,'refinement-delivery/history-checks.json'),JSON.stringify({quotes:rows.length,items:items.length,storedValuesUnchanged:true},null,2));
+})().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.kill());

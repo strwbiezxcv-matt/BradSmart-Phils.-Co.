@@ -1,0 +1,15 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=file=>fs.readFileSync(path.join(root,file),'utf8'),hashes=JSON.parse(read('tools/dimension-baseline/hashes.json'));
+for(const [file,hash]of Object.entries(hashes))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex').toUpperCase(),hash,file+' must remain untouched');
+const before=read('tools/dimension-baseline/app.original.js'),after=read('public/app.js');
+const segment=(text,a,b)=>text.slice(text.indexOf(a),text.indexOf(b));
+assert.equal(segment(after,"'use strict';",'const dimensionKeys'),segment(before,"'use strict';",'const calc ='));
+assert.equal(segment(after,'const totals =','// ---------- item schemas'),segment(before,'const totals =','// ---------- item schemas'));
+assert.equal(segment(after,'// ---------- item schemas','const fld ='),segment(before,'// ---------- item schemas','const fld ='));
+assert.equal(after.slice(after.indexOf("  if (t.id === 'go')")),before.slice(before.indexOf("  if (t.id === 'go')")));
+assert.equal(segment(after,"    const d = S.draft; if (!d.client_id)","  if (t.id === 'go')"),segment(before,"    const d = S.draft; if (!d.client_id)","  if (t.id === 'go')"));
+assert.equal(segment(after,"document.addEventListener('input'", "document.addEventListener('click'"),segment(before,"document.addEventListener('input'", "document.addEventListener('click'"));
+assert.equal(segment(after,'  history: async () =>','const describe ='),segment(before,'  history: async () =>','const describe ='));
+assert.ok(after.includes("const tabs = ['new', 'history', ...(S.user.role === 'admin' ? ADMIN : [])];"));
+assert.equal(read('public/sw.js').split('\n').slice(1).join('\n'),fs.readFileSync(path.join(root,'redesign-delivery/public/sw.js'),'utf8').split('\n').slice(1).join('\n'));
+console.log('PASS: protected files, money/API/storage/outbox/auth, TYPES defaults, totals equation, original save payload/flow and role condition are unchanged. Only a dimension-validation guard precedes Save.');

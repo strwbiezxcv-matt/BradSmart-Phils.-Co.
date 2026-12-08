@@ -1,0 +1,65 @@
+[
+  {
+    "file": "test_engine.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "PASS ENC area got 8737000 excel 8737000\nPASS ENC F36 grand got 35471.75782768073 excel 35471.75782768073\nPASS ENC F41 got 81585.04300366569 excel 81585.04300366569\nPASS ENC selling F42 got 116550.06143380814 excel 116550.06143380814\nPASS ENC K9 got 116555 excel 116555\nPASS PB area got 2806800 excel 2806800\nPASS PB F36 got 4660.54548542596 excel 4660.54548542596\nPASS PB F44 got 16846.531115193666 excel 16846.531115193666\nPASS PB K12 got 16850 excel 16850\nPASS SF total C16 got 461.34987229239454 excel 461.34987229239454\nPASS SF C17 got 600 excel 600\nPASS LINE ceil(154.1058*1.3,5) got 205 excel 205\nPASS PNL H got 350 excel 350\nPASS PNL W got 240 excel 240\nPASS PNL D got 90 excel 90\nPASS PNL area got 498200 excel 498200\nPASS PNL E45 got 2402.97088 excel 2402.97088\nPASS PNL E56 labor got 1119.5117865606019 excel 1119.5117865606019\nPASS PNL markup got 419.8169199602257 excel 419.8169199602257\nPASS PNL E59 got 8263.063186518728 excel 8263.063186518728\nPASS PNL L12 got 8265 excel 8265\n\nALL MATCH\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_panel_pricing.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "{\n  \"cases\": 32,\n  \"comparisons\": 512,\n  \"mismatches\": 0,\n  \"worstRelativeDifference\": 2.69409882667069e-16,\n  \"screenshotPrices\": [\n    24855,\n    28050,\n    41790,\n    56815\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_panel_pricing_source.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "{\n  cases: 36,\n  comparisons: 4730,\n  mismatches: 0,\n  worstRelativeDifference: 4.224053971603512e-16\n}\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_api.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "37 API assertions passed\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_workbook.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "Cached formula cells skipped: []\nMatrix errors: []\n4367 workbook assertions passed\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_detail_contract.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "822 cases: 43771 complete detail rows and 1639 source subtotal groups; purity, unpriced schedule and 18-row limit passed.\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_existing_calculator_outputs.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "822 baseline calculator cases verify 143640 scalar/string/array values; 4 explicitly approved NEMA4X cases correct 28 dependent outputs; all other values unchanged.\n",
+    "stderr": ""
+  },
+  {
+    "file": "test_pdf.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "92 PDF writer assertions passed; three-type, multi-page and provisional fixtures written.\n",
+    "stderr": ""
+  },
+  {
+    "file": "tools/panel-scope-browser.js",
+    "passed": true,
+    "exitCode": 0,
+    "stdout": "PASS: ₱24,855.00  / ₱24,855.00  / ₱28,050.00  / ₱41,790.00  / ₱56,815.00 \n",
+    "stderr": ""
+  }
+]

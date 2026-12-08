@@ -1,0 +1,82 @@
+[
+  {
+    "file": "public/engine.js",
+    "status": "changed",
+    "sha256": "c3ef72adfcbeeb73932c0474b3e58d9434e649125d337c853e1167a114162bee"
+  },
+  {
+    "file": "public/workbook-calculators.js",
+    "status": "changed",
+    "sha256": "b3e7ed0ad00289dfc43cc037b73b38ed300271487624a35b88113c45821daee6"
+  },
+  {
+    "file": "public/workbook-data.js",
+    "status": "changed",
+    "sha256": "075f1f6a8a09dd74b88f3b0bde4310bd81eca3f22d12f574a13e3721a43750e7"
+  },
+  {
+    "file": "public/app.js",
+    "status": "changed",
+    "sha256": "ccf1848539c9c14b3266e79e679ea9719516171e5f0db399319c61e89b57ef98"
+  },
+  {
+    "file": "public/style.css",
+    "status": "changed",
+    "sha256": "668ee3054696ede71590ed8fdde3d6f3feacd8a0a6d44ea76f3dabba413b8db8"
+  },
+  {
+    "file": "public/pdf.js",
+    "status": "changed",
+    "sha256": "f191197bd988a5b23fd4d880dff8b57f9ce91e5147b8c70226335eb57c877706"
+  },
+  {
+    "file": "public/sw.js",
+    "status": "changed",
+    "sha256": "e0fee62c6e0fd6cfb08d3872e4471a75df471e782adc44c5718bbc16f713889d"
+  },
+  {
+    "file": "test_panel_sizes.js",
+    "status": "new",
+    "sha256": "30bb3c0f931d5ded16b91e4a814172f52b172dc68c94bde85c6bf7fed6fb01ca"
+  },
+  {
+    "file": "test_panel_sizes_browser.js",
+    "status": "new",
+    "sha256": "2c5665d4734e21fd809dbe42cd65edd4d2569ab3d3ff939b4c2e8170db27841a"
+  },
+  {
+    "file": "fixtures/panel-inputs.json",
+    "status": "new",
+    "sha256": "96583a7ec3a7de08966f16103b95645267949a8d3e1b221a26c83caf2a73f16e"
+  },
+  {
+    "file": "fixtures/panel-oracle.json",
+    "status": "new",
+    "sha256": "8c01e8a98e5f721abc106c9da62aae4e0986c2ef81253a8164c1843f6bd6e52a"
+  },
+  {
+    "file": "tools/panel-oracle.py",
+    "status": "new",
+    "sha256": "e67eeb235263b2020818c618f44bdf8ef5d63215dacfaa5181f222443992d2d6"
+  },
+  {
+    "file": "tools/prepare-panel-cases.js",
+    "status": "new",
+    "sha256": "be813bed62bfaf52009b6280c4d4a62f026277bbe62db8cd9fc881aa07c4fa91"
+  },
+  {
+    "file": "tools/package-panel-size.js",
+    "status": "new",
+    "sha256": "d8b8c847591dcf5beed77b551274ce058af44e6b997ceaf955ba99ff531fc492"
+  },
+  {
+    "file": "tools/workbook.json",
+    "status": "changed",
+    "sha256": "7185397fe88cfa62d7ad39c07b39a2a053219629bbf948dbf0f830de4d403b1b"
+  },
+  {
+    "file": "public/index.html",
+    "status": "untouched reference copy",
+    "sha256": "59c7f8237dac76ac0ced224cd75feafa41d38757cc13d847f785c2e94b65017f"
+  }
+]

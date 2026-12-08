@@ -1,0 +1,15 @@
+{
+  "checks": 134,
+  "fullCatalog": 2631,
+  "missingListPrices": 261,
+  "unpricedListEntries": 278,
+  "revisions": 6,
+  "concurrentConflict": true,
+  "stableLineComparison": true,
+  "consistentBackup": true,
+  "originalRecordsImmutable": true,
+  "saved4xPricePreserved": true,
+  "revision4xSourcePriceCorrect": true,
+  "migrationIdempotent": true,
+  "originalRoutesPresent": true
+}

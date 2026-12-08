@@ -1,0 +1,128 @@
+{
+  "axes": [
+    {
+      "type": "ATS",
+      "axis": "h",
+      "oracle": 126950,
+      "node": 126950,
+      "ui": 126950
+    },
+    {
+      "type": "ATS",
+      "axis": "w",
+      "oracle": 126180,
+      "node": 126180,
+      "ui": 126180
+    },
+    {
+      "type": "ATS",
+      "axis": "d",
+      "oracle": 125900,
+      "node": 125900,
+      "ui": 125900
+    },
+    {
+      "type": "MTS",
+      "axis": "h",
+      "oracle": 14145,
+      "node": 14145,
+      "ui": 14145
+    },
+    {
+      "type": "MTS",
+      "axis": "w",
+      "oracle": 14605,
+      "node": 14605,
+      "ui": 14605
+    },
+    {
+      "type": "MTS",
+      "axis": "d",
+      "oracle": 14025,
+      "node": 14025,
+      "ui": 14025
+    },
+    {
+      "type": "ECB",
+      "axis": "h",
+      "oracle": 3100,
+      "node": 3100,
+      "ui": 3100
+    },
+    {
+      "type": "ECB",
+      "axis": "w",
+      "oracle": 3070,
+      "node": 3070,
+      "ui": 3070
+    },
+    {
+      "type": "ECB",
+      "axis": "d",
+      "oracle": 2895,
+      "node": 2895,
+      "ui": 2895
+    }
+  ],
+  "onlineTotal": 153035,
+  "offlineTotal": 153035,
+  "onlineItems": [
+    {
+      "type": "ATS",
+      "size": {
+        "h": 413.5,
+        "w": 633.5,
+        "d": 433.5
+      },
+      "price": 130335
+    },
+    {
+      "type": "MTS",
+      "size": {
+        "h": 563.5,
+        "w": 373.5,
+        "d": 213.5
+      },
+      "price": 17595
+    },
+    {
+      "type": "ECB",
+      "size": {
+        "h": 343.5,
+        "w": 303.5,
+        "d": 213.5
+      },
+      "price": 5105
+    }
+  ],
+  "offlineItems": [
+    {
+      "type": "ATS",
+      "size": {
+        "h": 413.5,
+        "w": 633.5,
+        "d": 433.5
+      },
+      "price": 130335
+    },
+    {
+      "type": "MTS",
+      "size": {
+        "h": 563.5,
+        "w": 373.5,
+        "d": 213.5
+      },
+      "price": 17595
+    },
+    {
+      "type": "ECB",
+      "size": {
+        "h": 343.5,
+        "w": 303.5,
+        "d": 213.5
+      },
+      "price": 5105
+    }
+  ],
+  "checks": "Focus retained; invalid dimensions block save and leave totals; warnings; rating/breaker changes; reset; PDF exclusion; real offline reload and sync"
+}

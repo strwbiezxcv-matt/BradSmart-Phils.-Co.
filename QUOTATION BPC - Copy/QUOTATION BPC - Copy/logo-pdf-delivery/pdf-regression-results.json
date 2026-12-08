@@ -1,0 +1,79 @@
+{
+  "fixtures": [
+    {
+      "fixture": "fixture-three-types",
+      "savedLinesVerified": 3,
+      "savedAccountingPreserved": true,
+      "headerVerified": true,
+      "beforePages": 1,
+      "currentPages": 1
+    },
+    {
+      "fixture": "fixture-45-lines",
+      "savedLinesVerified": 45,
+      "savedAccountingPreserved": true,
+      "headerVerified": true,
+      "beforePages": 4,
+      "currentPages": 4
+    },
+    {
+      "fixture": "fixture-provisional",
+      "savedLinesVerified": 3,
+      "savedAccountingPreserved": true,
+      "headerVerified": true,
+      "beforePages": 1,
+      "currentPages": 1
+    }
+  ],
+  "pages": [
+    {
+      "fixture": "fixture-three-types",
+      "page": 1,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    },
+    {
+      "fixture": "fixture-45-lines",
+      "page": 1,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    },
+    {
+      "fixture": "fixture-45-lines",
+      "page": 2,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    },
+    {
+      "fixture": "fixture-45-lines",
+      "page": 3,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    },
+    {
+      "fixture": "fixture-45-lines",
+      "page": 4,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    },
+    {
+      "fixture": "fixture-provisional",
+      "page": 1,
+      "wordmarkClips": 1,
+      "originalJpegIdentical": true,
+      "footerMatchesPageTree": true
+    }
+  ],
+  "protectedFilesIdentical": [
+    "seed.json",
+    "migrate.js",
+    "public/workbook-runtime.js",
+    "public/workbook-data.js"
+  ],
+  "logoSha256": "78e92ed5ab2ca4ea90cfafe2e973941f6fe2406e07de751c7753f7131dbe4970"
+}

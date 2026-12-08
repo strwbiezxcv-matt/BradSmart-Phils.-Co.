@@ -1,0 +1,59 @@
+{
+  "pypdf": "7.0.1",
+  "fixtures": [
+    {
+      "name": "sample-six-panels",
+      "pages": 2,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    },
+    {
+      "name": "full-header-revision",
+      "pages": 2,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    },
+    {
+      "name": "forty-items",
+      "pages": 6,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    },
+    {
+      "name": "provisional",
+      "pages": 2,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    },
+    {
+      "name": "accounting-zero",
+      "pages": 2,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    },
+    {
+      "name": "uploaded-jpeg-images",
+      "pages": 2,
+      "strictParse": true,
+      "headerAndScheduleMatch": true,
+      "savedAmountsMatch": true,
+      "noInternalCosting": true
+    }
+  ],
+  "pages": 16,
+  "browserPrint": {
+    "pages": 2,
+    "customerBodyTextIdentical": true,
+    "strictParse": true
+  }
+}

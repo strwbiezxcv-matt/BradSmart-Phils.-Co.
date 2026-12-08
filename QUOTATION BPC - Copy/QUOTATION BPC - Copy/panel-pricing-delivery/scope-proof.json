@@ -1,0 +1,277 @@
+{
+  "trackedFiles": 41,
+  "unchanged": 33,
+  "unexpectedChanges": [],
+  "cssChange": "Only appended .complete-cost-lines rules; original prefix verified by SHA-256",
+  "files": [
+    {
+      "file": "public/app.js",
+      "before": "3E031B128AE6EBECAC4F2DA0E57D07B23924E5787579243E2C7F409C81572B8A",
+      "after": "6E3DD274339A02C80EBA419631E8AE2C6E19C348B8B7CA24B7A8E1FCB8DB005F",
+      "changed": true
+    },
+    {
+      "file": "public/brand.jpg",
+      "before": "78E92ED5AB2CA4EA90CFAFE2E973941F6FE2406E07DE751C7753F7131DBE4970",
+      "after": "78E92ED5AB2CA4EA90CFAFE2E973941F6FE2406E07DE751C7753F7131DBE4970",
+      "changed": false
+    },
+    {
+      "file": "public/brand.js",
+      "before": "935DE8F29A6192907A9746BCA6C85906C91DFB181968E83CE7C131C2F2F7DB3F",
+      "after": "935DE8F29A6192907A9746BCA6C85906C91DFB181968E83CE7C131C2F2F7DB3F",
+      "changed": false
+    },
+    {
+      "file": "public/brand.svg",
+      "before": "861CE011CA7DB0066BFEDD8D4124892E43E3630FD366BB76EFDC9014B9DBA286",
+      "after": "861CE011CA7DB0066BFEDD8D4124892E43E3630FD366BB76EFDC9014B9DBA286",
+      "changed": false
+    },
+    {
+      "file": "public/breaker-source.js",
+      "before": "684FE26721EF150EFB769990EDE50666232E35F097CA095C0D16D2F5E7893F07",
+      "after": "684FE26721EF150EFB769990EDE50666232E35F097CA095C0D16D2F5E7893F07",
+      "changed": false
+    },
+    {
+      "file": "public/describe-item.js",
+      "before": "9FF6202F6B3DF77E5F63559B7901CB9EC5A444E07E12F1B785249F59D444B4C7",
+      "after": "9FF6202F6B3DF77E5F63559B7901CB9EC5A444E07E12F1B785249F59D444B4C7",
+      "changed": false
+    },
+    {
+      "file": "public/document-defaults.js",
+      "before": "26E1F13A90DB56502E3D656875E6AD81FBCDDEC41C9619314B2F4BBE83E36909",
+      "after": "26E1F13A90DB56502E3D656875E6AD81FBCDDEC41C9619314B2F4BBE83E36909",
+      "changed": false
+    },
+    {
+      "file": "public/engine.js",
+      "before": "7BF46736DD4630B566E2FF4752037064548BDAE448C7D9763B5CE60EB59E8543",
+      "after": "45FFD6D4A6D819B9E5BB8F024A69B024C10793B34F2FC4BD807002E2E9198546",
+      "changed": true
+    },
+    {
+      "file": "public/icon.svg",
+      "before": "FE06ACA89D52F798981C588456A5F3CB9D0425D1B4EE0F349E3E43F1A194B9DB",
+      "after": "FE06ACA89D52F798981C588456A5F3CB9D0425D1B4EE0F349E3E43F1A194B9DB",
+      "changed": false
+    },
+    {
+      "file": "public/index.html",
+      "before": "25AD0095066071DD7FAF8D3AB91B0285E2ACFFFAAB467DC71C132CFCCEBCEDE9",
+      "after": "25AD0095066071DD7FAF8D3AB91B0285E2ACFFFAAB467DC71C132CFCCEBCEDE9",
+      "changed": false
+    },
+    {
+      "file": "public/manifest.webmanifest",
+      "before": "CD2B38C321EFF9838CA6BF0EF15528FDAB454F81E8A0CBBED2EF35EB3E883DFF",
+      "after": "CD2B38C321EFF9838CA6BF0EF15528FDAB454F81E8A0CBBED2EF35EB3E883DFF",
+      "changed": false
+    },
+    {
+      "file": "public/motion.js",
+      "before": "4F6DB223A8577A86801FAD2CA44DC137C21BD28F4CB60CC82338A02473DE3B0C",
+      "after": "4F6DB223A8577A86801FAD2CA44DC137C21BD28F4CB60CC82338A02473DE3B0C",
+      "changed": false
+    },
+    {
+      "file": "public/pdf-layout.js",
+      "before": "C53B7CA75A799FB0FD271373616EA25BD80B6E59EC198BBE2129B036038BD22C",
+      "after": "C53B7CA75A799FB0FD271373616EA25BD80B6E59EC198BBE2129B036038BD22C",
+      "changed": false
+    },
+    {
+      "file": "public/pdf.js",
+      "before": "EEFAB40349DCC9E47495B087099B70124447728565BE1F4AA2247CD7F65F9754",
+      "after": "EEFAB40349DCC9E47495B087099B70124447728565BE1F4AA2247CD7F65F9754",
+      "changed": false
+    },
+    {
+      "file": "public/quote-status-config.js",
+      "before": "0B9834F7E839A5CC6A657360332EC521A32FA353961BB42C1C3CBD3C0D6E0118",
+      "after": "0B9834F7E839A5CC6A657360332EC521A32FA353961BB42C1C3CBD3C0D6E0118",
+      "changed": false
+    },
+    {
+      "file": "public/style.css",
+      "before": "8B56F093AF23AB04044E937492BB743CDD00A57930CEE0DEA6E6540B8E54CD6C",
+      "after": "4E457F70E132F7DDC733F434EA58A39DB67696E1A035876D755D44FC3323AFF8",
+      "changed": true
+    },
+    {
+      "file": "public/sw.js",
+      "before": "5C41567FF239F2CF7F4D7E680E9A0C0D0EEE54138419355F326BA29608531EBA",
+      "after": "4BEC30AEC32D0EFEF79BE516E2AD04AD45D7F35FC99ECCFDA11BB3E7D32BF4F5",
+      "changed": true
+    },
+    {
+      "file": "public/ui.js",
+      "before": "F88B0E4E0410B432F0A5E58A0EBF2B65745BCBF8839542AB7D0F4CD549D595FF",
+      "after": "F88B0E4E0410B432F0A5E58A0EBF2B65745BCBF8839542AB7D0F4CD549D595FF",
+      "changed": false
+    },
+    {
+      "file": "public/workbook-calculators.js",
+      "before": "BDBA57A4B95321EDE6F4BAC8D7C07E2778B7FE6615584A6DC64213CBF70F4F5D",
+      "after": "ACEFB25AE026718867B9BAD5B0EEB8AD23A01FE4CED272DDFE86D86D72F347D4",
+      "changed": true
+    },
+    {
+      "file": "public/workbook-data.js",
+      "before": "075F1F6A8A09DD74B88F3B0BDE4310BD81ECA3F22D12F574A13E3721A43750E7",
+      "after": "075F1F6A8A09DD74B88F3B0BDE4310BD81ECA3F22D12F574A13E3721A43750E7",
+      "changed": false
+    },
+    {
+      "file": "public/workbook-runtime.js",
+      "before": "7AD57EE72EEAF6F2CC4C94C7527ED71888C7B9FBE7D3A5CFBF9299B274BC1773",
+      "after": "7AD57EE72EEAF6F2CC4C94C7527ED71888C7B9FBE7D3A5CFBF9299B274BC1773",
+      "changed": false
+    },
+    {
+      "file": "public/modules/api.js",
+      "before": "2DDC73381681501E67B5004DD0203297207A72E40F66D217DED0384306813749",
+      "after": "2DDC73381681501E67B5004DD0203297207A72E40F66D217DED0384306813749",
+      "changed": false
+    },
+    {
+      "file": "public/modules/breaker-grid.js",
+      "before": "F26AD0F07408CA61E607E8FE88FF316FB81D77ADBD447E8C728FB6FF5DADF45A",
+      "after": "4696AF1F4C66AD757810632CB182AE5B1B0127A69EE44E21650C8EE77C18057B",
+      "changed": true
+    },
+    {
+      "file": "public/modules/breaker-rows.js",
+      "before": "7953B089B387C6D0D34375293549C8C6B84926EC3F7E155778EABC8BA66AE588",
+      "after": "080EB4EF6846DDAD29DCD46DDCDED6FA94583C7E91BAE651DB38EECAB4D43BCF",
+      "changed": true
+    },
+    {
+      "file": "public/modules/document-settings.js",
+      "before": "F36AAA976AD4369803804C784111E04CCDADBDE85347136278F3B2D0F6E0294F",
+      "after": "F36AAA976AD4369803804C784111E04CCDADBDE85347136278F3B2D0F6E0294F",
+      "changed": false
+    },
+    {
+      "file": "public/modules/fields.js",
+      "before": "70A860EDB322C0F9923B3DFA4B44A3ACAA45C213FC09E69D1661174BA8BC1AC1",
+      "after": "70A860EDB322C0F9923B3DFA4B44A3ACAA45C213FC09E69D1661174BA8BC1AC1",
+      "changed": false
+    },
+    {
+      "file": "public/modules/format.js",
+      "before": "BAF19EE4F350B53A49CCF5DD262B7DF1DAB3D57CC2B75889D1C4EFE517A97C3E",
+      "after": "BAF19EE4F350B53A49CCF5DD262B7DF1DAB3D57CC2B75889D1C4EFE517A97C3E",
+      "changed": false
+    },
+    {
+      "file": "public/modules/item-cards.js",
+      "before": "2C91EB3BE1CA532D5257082F8557A0E8A1D0519E5B85529CDFE25D8536F1E94D",
+      "after": "8F1AF40BA97242F87D656F148B1F9A321CD82423EB3D96FCDC8194329801EDA9",
+      "changed": true
+    },
+    {
+      "file": "public/modules/item-description.js",
+      "before": "49978224E68FE9830761985FAA55E810CDD70B0F5BC2164C188D0CF2BD117295",
+      "after": "49978224E68FE9830761985FAA55E810CDD70B0F5BC2164C188D0CF2BD117295",
+      "changed": false
+    },
+    {
+      "file": "public/modules/products.js",
+      "before": "E0F2DE0EFB0611A0A0DD6370D6DCFFC4BB7F86653D57671BB05173D91E418F31",
+      "after": "E0F2DE0EFB0611A0A0DD6370D6DCFFC4BB7F86653D57671BB05173D91E418F31",
+      "changed": false
+    },
+    {
+      "file": "public/modules/quotation-header.js",
+      "before": "1C67A21A922D9C961237B84F89063CAD0DF089982E8BE073E9A6E26721DB83C0",
+      "after": "1C67A21A922D9C961237B84F89063CAD0DF089982E8BE073E9A6E26721DB83C0",
+      "changed": false
+    },
+    {
+      "file": "public/modules/quotation-views.js",
+      "before": "3C47D529B5465780CE8FF48C8A84E9FDD050C2FD28C60065E2B8A1F2E11E7BFE",
+      "after": "3C47D529B5465780CE8FF48C8A84E9FDD050C2FD28C60065E2B8A1F2E11E7BFE",
+      "changed": false
+    },
+    {
+      "file": "public/modules/state.js",
+      "before": "B922127DA01C79925015DDF3C90866E7D59572A2D3D3588118E8A21FB4B19B5B",
+      "after": "B922127DA01C79925015DDF3C90866E7D59572A2D3D3588118E8A21FB4B19B5B",
+      "changed": false
+    },
+    {
+      "file": "public/modules/status.js",
+      "before": "FCCBCD4509A6471D96BC502965FB932C3B11EA153100506AABE53A1FB219E527",
+      "after": "FCCBCD4509A6471D96BC502965FB932C3B11EA153100506AABE53A1FB219E527",
+      "changed": false
+    },
+    {
+      "file": "public/modules/ui-hooks.js",
+      "before": "0F8C72710205BB748E8FF5AD5799D7441E10810D05D56A4F851431DF320D4E4B",
+      "after": "0F8C72710205BB748E8FF5AD5799D7441E10810D05D56A4F851431DF320D4E4B",
+      "changed": false
+    },
+    {
+      "file": "public/modules/validation.js",
+      "before": "A201A46D02E9C7250CF5AD356C94690A73AB5022BEB4B348088286A01293AC53",
+      "after": "A201A46D02E9C7250CF5AD356C94690A73AB5022BEB4B348088286A01293AC53",
+      "changed": false
+    },
+    {
+      "file": "public/modules/views.js",
+      "before": "7E4FAE322E1B45ECE2AC0FC7FC7C1FB8B2D2352325F4E1D81CEF4E73A98B23A6",
+      "after": "7E4FAE322E1B45ECE2AC0FC7FC7C1FB8B2D2352325F4E1D81CEF4E73A98B23A6",
+      "changed": false
+    },
+    {
+      "file": "server.js",
+      "before": "6701414D51DB708BB6C95C2893008FB23979F6A1C0A40E3FB2D8087E932AC64C",
+      "after": "6701414D51DB708BB6C95C2893008FB23979F6A1C0A40E3FB2D8087E932AC64C",
+      "changed": false
+    },
+    {
+      "file": "seed.json",
+      "before": "FAD280B5BFEAD67DAA8A5CBE2BEC39E7337A0762D46ACAC84076C3E6A9DE7F1F",
+      "after": "FAD280B5BFEAD67DAA8A5CBE2BEC39E7337A0762D46ACAC84076C3E6A9DE7F1F",
+      "changed": false
+    },
+    {
+      "file": "package.json",
+      "before": "0F85933B5D0F817A22CAEF3D3508755A70BBD885AEFE2ECCECDECB8C5105B950",
+      "after": "0F85933B5D0F817A22CAEF3D3508755A70BBD885AEFE2ECCECDECB8C5105B950",
+      "changed": false
+    },
+    {
+      "file": "migrate.js",
+      "before": "02CE9A56F0879E631F25ED62AB65618EAFD6FF8F29BFC62D483E7EC7377CB1DF",
+      "after": "02CE9A56F0879E631F25ED62AB65618EAFD6FF8F29BFC62D483E7EC7377CB1DF",
+      "changed": false
+    }
+  ],
+  "modified": [
+    "public/app.js",
+    "public/engine.js",
+    "public/workbook-calculators.js",
+    "public/modules/breaker-rows.js",
+    "public/modules/breaker-grid.js",
+    "public/modules/item-cards.js",
+    "public/style.css",
+    "public/sw.js",
+    "server-extensions.js",
+    "test_dynamic_grid_browser.js"
+  ],
+  "added": [
+    "fixtures/panel-workbook-oracle.json",
+    "test_panel_pricing.js",
+    "test_panel_pricing_source.js",
+    "tools/panel-scope-browser.js",
+    "tools/panel-browser-harness.js",
+    "tools/panel-playwright-harness.js",
+    "tools/prepare-panel-playwright.py",
+    "tools/run-panel-checks.js",
+    "tools/package-panel-pricing.py"
+  ]
+}

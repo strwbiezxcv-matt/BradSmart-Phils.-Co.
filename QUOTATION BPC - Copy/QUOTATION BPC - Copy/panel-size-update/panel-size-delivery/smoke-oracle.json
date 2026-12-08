@@ -1,0 +1,40 @@
+{
+  "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+  "oracle": "LibreOffice com.sun.star.comp.configuration.DefaultProvider",
+  "cases": [
+    {
+      "id": "BRADSMART|PANELBOARD|15A-100A|230V|C1|NEMA 12|empty|standard",
+      "input": {
+        "profile": "BRADSMART",
+        "panelType": "PANELBOARD",
+        "name": "LP",
+        "rating": "15A-100A",
+        "nema": "NEMA 12",
+        "voltage": "230V",
+        "cubicles": 1,
+        "plate": "",
+        "build": "",
+        "metering": false,
+        "ct": "CT 50/5A",
+        "pilot": false,
+        "extras": 0,
+        "main": null,
+        "branches": []
+      },
+      "oracle": {
+        "price": 8265.0,
+        "selling": 8263.063186518728,
+        "standard": {
+          "h": 350.0,
+          "w": 240.0,
+          "d": 90.0
+        },
+        "used": {
+          "h": 350.0,
+          "w": 240.0,
+          "d": 90.0
+        }
+      }
+    }
+  ]
+}

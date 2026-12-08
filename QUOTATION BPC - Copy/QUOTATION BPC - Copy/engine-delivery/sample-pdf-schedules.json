@@ -1,0 +1,296 @@
+{
+  "source": "BPC2026 - J439 - OCTOBER 26, 2026 - JECO DEVELOPMENT CORPORATION.pdf",
+  "sourceHash": "b2033fe6a025235ba2109802411fe7625a21c792bf26961c756bb9f263b7b2aa",
+  "panels": [
+    {
+      "designation": "2PB (2F)",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "60AT/100AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "15KAIC",
+          "type": "MCCB",
+          "model": "EZC100N3060"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 8,
+          "atf": "20AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74120"
+        },
+        {
+          "group": "",
+          "qty": 8,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        }
+      ]
+    },
+    {
+      "designation": "1PB (GF)",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "100AT/100AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "30KAIC",
+          "type": "MCCB",
+          "model": "EZC100H3100"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 1,
+          "atf": "80AT/125AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9N18357"
+        },
+        {
+          "group": "",
+          "qty": 1,
+          "atf": "63AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74163"
+        },
+        {
+          "group": "",
+          "qty": 12,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        },
+        {
+          "group": "",
+          "qty": 6,
+          "atf": "20AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74120"
+        }
+      ]
+    },
+    {
+      "designation": "1BPB (LL1)",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "75AT/100AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "30KAIC",
+          "type": "MCCB",
+          "model": "EZC100H3075"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 1,
+          "atf": "40AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74140"
+        },
+        {
+          "group": "",
+          "qty": 15,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        },
+        {
+          "group": "",
+          "qty": 4,
+          "atf": "20AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74120"
+        }
+      ]
+    },
+    {
+      "designation": "2BPB (LL2)",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "100AT/100AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "15KAIC",
+          "type": "MCCB",
+          "model": "EZC100N3100"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 2,
+          "atf": "32AT/63AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F84332"
+        },
+        {
+          "group": "",
+          "qty": 1,
+          "atf": "40AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74140"
+        },
+        {
+          "group": "",
+          "qty": 2,
+          "atf": "80AT/125AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9N18357"
+        },
+        {
+          "group": "",
+          "qty": 1,
+          "atf": "63AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74163"
+        },
+        {
+          "group": "",
+          "qty": 6,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        },
+        {
+          "group": "",
+          "qty": 4,
+          "atf": "20AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74120"
+        }
+      ]
+    },
+    {
+      "designation": "ACCU",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "75AT/100AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "10KAIC",
+          "type": "MCCB",
+          "model": "EZC100F3075"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 6,
+          "atf": "32AT/63AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F84332"
+        },
+        {
+          "group": "",
+          "qty": 2,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        }
+      ]
+    },
+    {
+      "designation": "ELEV",
+      "schedule": [
+        {
+          "group": "MAIN :",
+          "qty": 1,
+          "atf": "50AT/100AF",
+          "pole": "3P",
+          "voltage": "380V",
+          "kaic": "10KAIC",
+          "type": "MCCB",
+          "model": "EZC100F3050"
+        },
+        {
+          "group": "BRANCHES :",
+          "qty": 1,
+          "atf": "32AT/63AF",
+          "pole": "3P",
+          "voltage": "400V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F84332"
+        },
+        {
+          "group": "",
+          "qty": 1,
+          "atf": "20AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74120"
+        },
+        {
+          "group": "",
+          "qty": 2,
+          "atf": "32AT/63AF",
+          "pole": "1P",
+          "voltage": "230V",
+          "kaic": "10KAIC",
+          "type": "MCB",
+          "model": "A9F74132"
+        }
+      ]
+    }
+  ]
+}

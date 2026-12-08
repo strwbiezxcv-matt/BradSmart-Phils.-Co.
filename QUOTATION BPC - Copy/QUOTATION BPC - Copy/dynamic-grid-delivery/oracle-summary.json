@@ -1,0 +1,275 @@
+{
+  "cases": 12,
+  "sets": 3,
+  "panelTypes": 4,
+  "oracleValues": 96,
+  "oldAndCompactComparisons": 192,
+  "inputEqualities": 12,
+  "mismatches": 0,
+  "worstRelativeDifference": 1.7636968203850257e-16,
+  "firstMismatches": [],
+  "protectedFilesUnchanged": [
+    "public/engine.js",
+    "public/workbook-calculators.js",
+    "public/workbook-runtime.js",
+    "public/workbook-data.js",
+    "server.js",
+    "seed.json",
+    "test_engine.js",
+    "public/pdf.js"
+  ],
+  "prices": [
+    {
+      "case": "MCB|PANELBOARD",
+      "oldPrice": 31190,
+      "compactPrice": 31190,
+      "oraclePrice": 31190,
+      "branches": [
+        {
+          "model": "EZ9F56120",
+          "qty": 3
+        },
+        {
+          "model": "EZ9F56232",
+          "qty": 2
+        },
+        {
+          "model": "EZ9F56363",
+          "qty": 1
+        }
+      ],
+      "main": "EZC100N3060"
+    },
+    {
+      "case": "MCB|ATS",
+      "oldPrice": 150435,
+      "compactPrice": 150435,
+      "oraclePrice": 150435,
+      "branches": [
+        {
+          "model": "EZ9F56120",
+          "qty": 3
+        },
+        {
+          "model": "EZ9F56232",
+          "qty": 2
+        },
+        {
+          "model": "EZ9F56363",
+          "qty": 1
+        }
+      ],
+      "main": "EZC100N3060"
+    },
+    {
+      "case": "MCB|MTS",
+      "oldPrice": 45015,
+      "compactPrice": 45015,
+      "oraclePrice": 45015,
+      "branches": [
+        {
+          "model": "EZ9F56120",
+          "qty": 3
+        },
+        {
+          "model": "EZ9F56232",
+          "qty": 2
+        },
+        {
+          "model": "EZ9F56363",
+          "qty": 1
+        }
+      ],
+      "main": "EZC100N3060"
+    },
+    {
+      "case": "MCB|ECB",
+      "oldPrice": 16185,
+      "compactPrice": 16185,
+      "oraclePrice": 16185,
+      "branches": [
+        {
+          "model": "EZ9F56120",
+          "qty": 3
+        },
+        {
+          "model": "EZ9F56232",
+          "qty": 2
+        },
+        {
+          "model": "EZ9F56363",
+          "qty": 1
+        }
+      ],
+      "main": "EZC100N3060"
+    },
+    {
+      "case": "MIXED|PANELBOARD",
+      "oldPrice": 115040,
+      "compactPrice": 115040,
+      "oraclePrice": 115040,
+      "branches": [
+        {
+          "model": "EZC100H3100",
+          "qty": 1
+        },
+        {
+          "model": "EZC250N3250",
+          "qty": 2
+        },
+        {
+          "model": "A9F74120",
+          "qty": 5
+        }
+      ],
+      "main": "EZC250N3250"
+    },
+    {
+      "case": "MIXED|ATS",
+      "oldPrice": 241090,
+      "compactPrice": 241090,
+      "oraclePrice": 241090,
+      "branches": [
+        {
+          "model": "EZC100H3100",
+          "qty": 1
+        },
+        {
+          "model": "EZC250N3250",
+          "qty": 2
+        },
+        {
+          "model": "A9F74120",
+          "qty": 5
+        }
+      ],
+      "main": "EZC250N3250"
+    },
+    {
+      "case": "MIXED|MTS",
+      "oldPrice": 143025,
+      "compactPrice": 143025,
+      "oraclePrice": 143025,
+      "branches": [
+        {
+          "model": "EZC100H3100",
+          "qty": 1
+        },
+        {
+          "model": "EZC250N3250",
+          "qty": 2
+        },
+        {
+          "model": "A9F74120",
+          "qty": 5
+        }
+      ],
+      "main": "EZC250N3250"
+    },
+    {
+      "case": "MIXED|ECB",
+      "oldPrice": 79830,
+      "compactPrice": 79830,
+      "oraclePrice": 79830,
+      "branches": [
+        {
+          "model": "EZC100H3100",
+          "qty": 1
+        },
+        {
+          "model": "EZC250N3250",
+          "qty": 2
+        },
+        {
+          "model": "A9F74120",
+          "qty": 5
+        }
+      ],
+      "main": "EZC250N3250"
+    },
+    {
+      "case": "TALL_FIRST|PANELBOARD",
+      "oldPrice": 382510,
+      "compactPrice": 382510,
+      "oraclePrice": 382510,
+      "branches": [
+        {
+          "model": "EZC630N3630N",
+          "qty": 1
+        },
+        {
+          "model": "EZC100N3060",
+          "qty": 3
+        },
+        {
+          "model": "A9F74163",
+          "qty": 4
+        }
+      ],
+      "main": "EZC630N3630N"
+    },
+    {
+      "case": "TALL_FIRST|ATS",
+      "oldPrice": 585470,
+      "compactPrice": 585470,
+      "oraclePrice": 585470,
+      "branches": [
+        {
+          "model": "EZC630N3630N",
+          "qty": 1
+        },
+        {
+          "model": "EZC100N3060",
+          "qty": 3
+        },
+        {
+          "model": "A9F74163",
+          "qty": 4
+        }
+      ],
+      "main": "EZC630N3630N"
+    },
+    {
+      "case": "TALL_FIRST|MTS",
+      "oldPrice": 459855,
+      "compactPrice": 459855,
+      "oraclePrice": 459855,
+      "branches": [
+        {
+          "model": "EZC630N3630N",
+          "qty": 1
+        },
+        {
+          "model": "EZC100N3060",
+          "qty": 3
+        },
+        {
+          "model": "A9F74163",
+          "qty": 4
+        }
+      ],
+      "main": "EZC630N3630N"
+    },
+    {
+      "case": "TALL_FIRST|ECB",
+      "oldPrice": 295585,
+      "compactPrice": 295585,
+      "oraclePrice": 295585,
+      "branches": [
+        {
+          "model": "EZC630N3630N",
+          "qty": 1
+        },
+        {
+          "model": "EZC100N3060",
+          "qty": 3
+        },
+        {
+          "model": "A9F74163",
+          "qty": 4
+        }
+      ],
+      "main": "EZC630N3630N"
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "saveCases": 36,
+  "widths": [
+    360,
+    768,
+    1440
+  ],
+  "branchCounts": [
+    0,
+    1,
+    3,
+    5,
+    18
+  ],
+  "mainOptional": true,
+  "defaultVisibleRows": 3,
+  "partialValidation": true,
+  "emptyRowsExcludedFromDraftOutboxSavedPdf": true,
+  "max18Enforced": true,
+  "middleDeletionCompacts": true,
+  "row21RulePreserved": true,
+  "clearAllConfirmed": true,
+  "enterTabAppend": true,
+  "reducedMotion": true,
+  "revisionPrefill": true,
+  "consoleErrors": 0,
+  "cases": [
+    {
+      "width": 360,
+      "count": 0,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 1,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 360,
+      "count": 0,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 2,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 360,
+      "count": 1,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 3,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 360,
+      "count": 1,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 4,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 360,
+      "count": 3,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 5,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 360,
+      "count": 3,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 6,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 360,
+      "count": 5,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 7,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 360,
+      "count": 5,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 8,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 360,
+      "count": 18,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 9,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 360,
+      "count": 18,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 10,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 768,
+      "count": 0,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 11,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 768,
+      "count": 0,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 12,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 768,
+      "count": 1,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 13,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 768,
+      "count": 1,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 14,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 768,
+      "count": 3,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 15,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 768,
+      "count": 3,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 16,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 768,
+      "count": 5,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 17,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 768,
+      "count": 5,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 18,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 768,
+      "count": 18,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 19,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 768,
+      "count": 18,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 20,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 1440,
+      "count": 0,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 21,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 1440,
+      "count": 0,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 22,
+      "pageCount": 1,
+      "unit": 8265,
+      "total": 8265,
+      "filledRows": 0,
+      "reloadedRows": 1
+    },
+    {
+      "width": 1440,
+      "count": 1,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 23,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 1440,
+      "count": 1,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 24,
+      "pageCount": 1,
+      "unit": 19975,
+      "total": 19975,
+      "filledRows": 1,
+      "reloadedRows": 2
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 25,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 26,
+      "pageCount": 1,
+      "unit": 31840,
+      "total": 31840,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 5,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 27,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 1440,
+      "count": 5,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 28,
+      "pageCount": 1,
+      "unit": 51685,
+      "total": 51685,
+      "filledRows": 5,
+      "reloadedRows": 6
+    },
+    {
+      "width": 1440,
+      "count": 18,
+      "offline": false,
+      "type": "PANELBOARD",
+      "quote": 29,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 1440,
+      "count": 18,
+      "offline": true,
+      "type": "PANELBOARD",
+      "quote": 30,
+      "pageCount": 1,
+      "unit": 135860,
+      "total": 135860,
+      "filledRows": 18,
+      "reloadedRows": 18
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": false,
+      "type": "ATS",
+      "quote": 31,
+      "pageCount": 1,
+      "unit": 144825,
+      "total": 144825,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": true,
+      "type": "ATS",
+      "quote": 32,
+      "pageCount": 1,
+      "unit": 144825,
+      "total": 144825,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": false,
+      "type": "MTS",
+      "quote": 33,
+      "pageCount": 1,
+      "unit": 33295,
+      "total": 33295,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": true,
+      "type": "MTS",
+      "quote": 34,
+      "pageCount": 1,
+      "unit": 33295,
+      "total": 33295,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": false,
+      "type": "ECB",
+      "quote": 35,
+      "pageCount": 1,
+      "unit": 21595,
+      "total": 21595,
+      "filledRows": 3,
+      "reloadedRows": 4
+    },
+    {
+      "width": 1440,
+      "count": 3,
+      "offline": true,
+      "type": "ECB",
+      "quote": 36,
+      "pageCount": 1,
+      "unit": 21595,
+      "total": 21595,
+      "filledRows": 3,
+      "reloadedRows": 4
+    }
+  ],
+  "pricePairs": [
+    {
+      "branches": 1,
+      "models": [
+        "EZC100N3060"
+      ],
+      "oldFullGridPrice": 19975,
+      "dynamicGridPrice": 19975,
+      "dimensions": {
+        "h": 387.5,
+        "w": 500,
+        "d": 90
+      }
+    },
+    {
+      "branches": 3,
+      "models": [
+        "EZC100N3060",
+        "EZC100H3100",
+        "A9F74120"
+      ],
+      "oldFullGridPrice": 31840,
+      "dynamicGridPrice": 31840,
+      "dimensions": {
+        "h": 434,
+        "w": 500,
+        "d": 90
+      }
+    },
+    {
+      "branches": 5,
+      "models": [
+        "EZC100N3060",
+        "EZC100H3100",
+        "A9F74120",
+        "EZC100N3060",
+        "EZC100H3100"
+      ],
+      "oldFullGridPrice": 51685,
+      "dynamicGridPrice": 51685,
+      "dimensions": {
+        "h": 509,
+        "w": 500,
+        "d": 90
+      }
+    }
+  ],
+  "protectedHashes": {
+    "public/engine.js": "7bf46736dd4630b566e2ff4752037064548bdae448c7d9763b5ce60eb59e8543",
+    "public/workbook-calculators.js": "bdba57a4b95321ede6f4bac8d7c07e2778b7fe6615584a6dc64213cbf70f4f5d",
+    "server.js": "6701414d51db708bb6c95c2893008fb23979f6a1c0a40e3fb2d8087e932ac64c",
+    "seed.json": "fad280b5bfead67daa8a5cbe2bec39e7337a0762d46acac84076c3e6a9de7f1f",
+    "test_engine.js": "65496acf3f81a584b5efdb6f05b748bd472677f23223e11200bcff14fc2ba3b9",
+    "public/pdf-layout.js": "c53b7ca75a799fb0fd271373616ea25bd80b6e59ec198bbe2129b036038bd22c",
+    "public/pdf.js": "eefab40349dcc9e47495b087099b70124447728565be1f4aa2247cd7f65f9754"
+  },
+  "scopeBaselineFilesVerified": 13
+}

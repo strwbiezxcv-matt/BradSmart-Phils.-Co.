@@ -1,0 +1,19 @@
+The numeric advance-width facts used by pdf-layout.js derive from Adobe Core 14
+AFM data as distributed in the installed pypdf PDF QA package. No font programs
+are included, embedded or downloaded at runtime. The upstream notice follows.
+
+Core 14 AFM Files - ReadMe
+
+This file and the 14 PostScript(R) AFM files it accompanies may be used, copied, and
+distributed for any purpose and without charge, with or without modification, provided that all
+copyright notices are retained; that the AFM files are not distributed without this file; that
+all modifications to this file or any of the AFM files are prominently noted in the modified
+file(s); and that this paragraph is not modified. Adobe Systems has no responsibility or
+obligation to support the use of the AFM files.
+
+Times-Roman, Times-Bold, Times-Italic:
+Copyright (c) 1985, 1987, 1989, 1990, 1993, 1997 Adobe Systems Incorporated.
+All Rights Reserved. Times is a trademark of Linotype-Hell AG and/or its subsidiaries.
+
+The application uses derived numeric widths only, transcribed into JavaScript by
+tools/build-times-metrics.py. The optional QA environment is separate from runtime.

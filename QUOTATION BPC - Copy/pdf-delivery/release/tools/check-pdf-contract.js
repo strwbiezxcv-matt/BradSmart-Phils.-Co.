@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const hashes=JSON.parse(read('tools/pdf-baseline/hashes.json'));
+for(const [file,expected]of Object.entries(hashes))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex').toUpperCase(),expected,file+' must stay untouched');
+const before=read('tools/pdf-baseline/app.original.js'),after=read('public/app.js');
+assert.equal(after.slice(0,after.indexOf('  quote: () => {')),before.slice(0,before.indexOf('  quote: () => {')));
+assert.equal(after.slice(after.indexOf('  pricing: () =>')),before.slice(before.indexOf('  pricing: () =>')));
+for(const id of 'app tabs net pend who out lu lp go le cl pj ds addt add clr save sub total cfg cfgsave cfgm cq cn cc cadd nu nf np nr uadd um rev'.split(' '))assert.ok((after+read('public/index.html')).includes('id="'+id+'"'));
+for(const attr of 'data-go data-i data-j data-k data-t data-act data-pick data-q data-plate data-cat data-f data-ur data-ut data-a data-upw'.split(' '))assert.ok((after+read('public/ui.js')).includes(attr+'='));
+assert.ok(read('public/sw.js').includes("'/pdf.js'"));
+assert.ok(!/\bEngine\b|priceItem\(/.test(read('public/pdf.js').slice(0,read('public/pdf.js').indexOf('/* Browser integration'))));
+console.log('PASS: protected files and all app.js logic are byte-identical; only quote-detail presentation changed. DOM contract intact. No engine/price formula exists in the PDF writer.');

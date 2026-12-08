@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Bradsmart Phils Co</title>
+  <meta name="theme-color" content="#0B0B0D">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+  <header id="top" class="mobile-bar noprint">
+    <button id="sidebar-open" class="icon-button" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <span class="mobile-brand">Bradsmart <span>Phils Co</span></span><span class="mobile-caption">QUOTATIONS</span>
+  </header>
+  <div id="sidebar-overlay" class="sidebar-overlay noprint" hidden></div>
+  <aside id="sidebar" class="sidebar noprint" aria-label="Bradsmart workspace">
+    <div class="brand-block">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="10" fill="#D71920"/><path d="M28 8 13 27h10l-3 13 15-20H25z" fill="#fff"/></svg>
+      <div class="brand-name"><strong>Bradsmart</strong><span>Phils Co</span></div>
+      <button id="sidebar-close" class="icon-button mobile-close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <button id="sidebar-collapse" class="sidebar-collapse" type="button" aria-label="Collapse sidebar" aria-controls="sidebar" aria-expanded="true" title="Collapse sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16m7-11-3 3 3 3"/></svg><span class="sidebar-label">Collapse sidebar</span></button>
+    <div id="sidebar-login" class="sidebar-login"></div>
+    <nav id="tabs" class="sidebar-nav" aria-label="Main" hidden></nav>
+    <div class="sidebar-footer">
+      <div id="account-user" class="account-user" hidden><span id="user-avatar" class="user-avatar" aria-hidden="true"></span><div class="account-copy"><span id="who"></span><span id="user-role" class="role-badge"></span></div></div>
+      <div class="connection-block"><span id="net" class="pill" role="status" aria-live="polite"></span><span id="pend" class="pill warn" role="status" aria-live="polite" hidden></span></div>
+      <button id="out" class="logout-button" type="button" title="Logout" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4m5-13 5 5-5 5m-6-5h11"/></svg><span class="sidebar-label">Logout</span></button>
+      <div class="sidebar-footnote">ELECTRICAL QUOTATION WORKSPACE</div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <div class="workspace-topline noprint"><span>BRADSMART PHILS CO</span><span>ELECTRICAL EQUIPMENT <b> / </b> QUOTATIONS</span></div>
+    <div class="print-brand"><strong>Bradsmart Phils Co</strong><span>Electrical equipment quotation</span></div>
+    <main id="app" tabindex="-1"></main>
+    <footer class="workspace-footer noprint"><span>Bradsmart Phils Co</span><span>Precision in every quotation.</span></footer>
+  </div>
+  <script src="workbook-data.js"></script>
+  <script src="workbook-runtime.js"></script>
+  <script src="workbook-calculators.js"></script>
+  <script src="engine.js"></script>
+  <script src="ui.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

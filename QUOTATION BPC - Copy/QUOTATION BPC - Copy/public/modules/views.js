@@ -1,0 +1,50 @@
+import { S, kv } from './state.js';
+import { $, esc, money } from './format.js';
+import { TYPES } from './products.js';
+import { totals, invalidDimensionItems, dimensionSummary } from './validation.js';
+import { itemCard } from './item-cards.js';
+import { api, isNet } from './api.js';
+import { loadStatusList, statusChip, statusCard, statusOf } from './status.js';
+import { newQuotationView,historyView,quoteView,compareView } from './quotation-views.js';
+import { settingsView, clientsView } from './document-settings.js';
+import { itemDescription } from './item-description.js';
+import { figureButton, panelStandardView } from './panel-standard-view.js';
+const view = {
+  login: () => `<section class="login" aria-labelledby="signin-title"><p class="eyebrow">YOUR WORKSPACE</p><h2 id="signin-title">Welcome back.</h2><p class="login-intro">Sign in to create and manage<br>your electrical quotations.</p><label>Username<input id="lu" autocomplete="username" placeholder="Enter your username"></label><label>Password<input id="lp" type="password" autocomplete="current-password" placeholder="Enter your password"></label><button class="pri" id="go">Sign in ${UI.icon('arrow')}</button><div class="err" id="le" role="alert"></div><div class="login-note">${UI.icon('lock')}<span>Sign in once online. Your saved session lets you keep working offline.</span></div></section>`,
+  new: newQuotationView,
+  history: historyView,
+  quote: quoteView,
+  compare: compareView,
+  documentSettings: settingsView,
+  panelStandard: panelStandardView,
+  pricing: () => `${UI.header('Pricing configuration', 'Manage rates and markups for new quotations.', `<button class="pri" id="cfgsave">${UI.icon('save')} Save configuration</button>`)}<section class="card"><div class="card-heading">${UI.icon('pricing')}<h2>Rates &amp; markups</h2></div><p class="mut">Changes affect new quotations only; saved quotations remain unchanged.</p><label for="cfg">Pricing configuration (JSON)</label><textarea id="cfg" rows="22" spellcheck="false" style="font-family:ui-monospace,SFMono-Regular,Consolas,monospace">${esc(JSON.stringify(S.boot.cfg, null, 2))}</textarea><div id="cfgm" role="status" class="save-message"></div></section>`,
+  workbookRates: () => {
+    const profile = S.rateProfile || 'BRADSMART', cells = Engine.workbook.Data.sheets[profile].cells, overrides = S.boot.cfg.workbook?.[profile] || {}, query = (S.rateQuery || '').toLowerCase();
+    const label = a => { const row = a.match(/\d+$/)[0]; return ['B','C','I','M','AC','AH'].map(col => cells[col + row]?.v).filter(v => typeof v === 'string').join(' · '); };
+    const rows = Object.entries(cells).filter(([a,c]) => (typeof c.v === 'number' || c.f) && (!query || (a + ' ' + label(a) + ' ' + (c.f || '')).toLowerCase().includes(query))).slice(0, 60);
+    return `${UI.header('Workbook rates', 'Manage the imported pricing tables and formulas.')}<section class="card"><div class="card-heading">${UI.icon('workbookRates')}<h2>Pricing tables</h2></div><p class="mut">Changes affect new quotes and are recorded in the audit log. Enter a number, or start with = to change a formula. Reset restores the imported workbook value.</p><div class="grid"><label>Profile<select id="rateProfile">${Object.keys(Engine.workbook.Data.sheets).map(s => `<option ${s === profile ? 'selected' : ''}>${s}</option>`).join('')}</select></label><label class="search-field">Find address, label or formula${UI.icon('search')}<input id="rateQuery" value="${esc(S.rateQuery || '')}" placeholder="e.g. paint, D30, markup"></label></div><p class="mut">Showing up to 60 matching cells. Configured overrides: ${Object.keys(overrides).length}.</p><div class="scroll" role="region" aria-label="Workbook rates" tabindex="0"><table><tr><th>Cell / label</th><th>Value or formula</th><th>Action</th></tr>${rows.map(([a,c]) => { const v = Object.hasOwn(overrides,a) ? overrides[a] : c.f ? {formula:c.f} : c.v; return `<tr><td>${esc(a)}<div class="mut">${esc(label(a))}</div></td><td><input style="min-width:280px" data-rate="${a}" value="${esc(v && typeof v === 'object' ? '=' + v.formula : v)}" aria-label="${esc(a)} pricing value"></td><td><button data-rate-reset="${a}">Reset</button></td></tr>`; }).join('')}</table></div></section>`;
+  },
+  plates: () => `${UI.header('Plate inventory', 'Maintain material prices across your quotation sheets.')}<section class="card table-card"><div class="card-heading">${UI.icon('plates')}<h2>Plate price list</h2><span class="mut">${S.boot.plates.length} plates</span></div><div class="scroll" role="region" aria-label="Plate inventory" tabindex="0"><table><tr><th>Sheet</th><th>Plate</th><th class="r">Price / sheet</th></tr>${S.boot.plates.map(p => `<tr><td>${p.sheet}</td><td>${esc(p.name)}</td><td class="r"><input style="width:110px" type="number" step="any" data-plate="${p.id}" value="${p.price}" aria-label="${esc(p.name)} price"></td></tr>`).join('')}</table></div><div class="table-note">Edit a price to update the inventory.</div></section>`,
+  catalog: () => {
+    const q=(S.cq||'').toLowerCase(), rows=(q.length<2?S.boot.catalog.slice(0,50):S.boot.catalog.filter(c=>[c.model,c.atf,c.origin_series||c.section].join(' ').toLowerCase().includes(q)).slice(0,100));
+    const voltages=[230,380,400,440,480,600];
+    return `${UI.header('Breaker catalog','Find equipment and maintain list and net prices.')}<section class="card"><div class="card-heading">${UI.icon('catalog')}<h2>Circuit breakers</h2><span class="mut">${S.boot.catalog.length} rows</span></div>
+      <label class="search-field">Search model, rating or series${UI.icon('search')}<input id="cq" value="${esc(S.cq||'')}" placeholder="Search the breaker catalog"></label>
+      <div class="scroll" role="region" aria-label="Breaker catalog" tabindex="0"><table><thead><tr><th>Model</th><th>Rating</th><th>Pole</th><th>KAIC</th><th class="r">List</th><th class="r">Net</th><th>Reference</th></tr></thead><tbody>
+      ${rows.map(c=>{
+        const unpriced=c.price===null||c.unpriced, family=PanelStandard.familyForBreaker(c), series=c.origin_series||c.section;
+        const kaic=(c.standard_source_row!=null||c.origin_series)?voltages.map(voltage=>`<div>${voltage} V · ${esc(PanelStandard.kaicForVoltage(c,voltage))}</div>`).join(''):`<div>240 V · ${esc(c.kaic240||'N/A')}</div><div>480 V · ${esc(c.kaic480||'N/A')}</div>`;
+        return `<tr><td>${esc(c.model)}${unpriced?'<span class="status-chip no-price-badge">No price</span>':''}<div class="mut">${esc(series)}${family?' · '+esc(family):''}</div></td><td>${esc(c.atf)}</td><td>${esc(c.pole)}</td><td class="catalog-kaic">${kaic}</td><td class="r"><input style="width:100px" type="number" step="any" data-cat="${c.id}" data-f="price" value="${c.price??''}" placeholder="${c.price===null?'No price':''}" aria-label="${esc(c.model)} list price"></td><td class="r"><input style="width:100px" type="number" step="any" data-cat="${c.id}" data-f="net" value="${+(c.net??0).toFixed(4)}" aria-label="${esc(c.model)} net price"></td><td>${figureButton(c)}</td></tr>`;
+      }).join('')}
+      </tbody></table></div>${rows.length?'':UI.state('No matching breakers','Try another model, rating or series.')}</section>`;
+  },
+  clients: clientsView,
+  users: async () => { const u = await api('GET', '/api/users'); return `${UI.header('User accounts', 'Manage access to the quotation workspace.', `<button class="pri" id="uadd">${UI.icon('plus')} Create user</button>`)}<section class="card"><div class="card-heading">${UI.icon('users')}<h2>New user</h2></div><div class="grid"><label>Username<input id="nu"></label><label>Full name<input id="nf"></label><label>Password (8+)<input id="np" type="password"></label><label>Role<select id="nr"><option value="user">Standard user</option><option value="admin">Administrator</option></select></label></div><div id="um" class="err save-message" role="alert"></div></section><section class="card table-card"><div class="card-heading"><h2>Team members</h2><span class="mut">${u.length} accounts</span></div><div class="scroll" role="region" aria-label="User accounts" tabindex="0">
+    <table><tr><th>User</th><th>Role</th><th>Status</th><th>Actions</th></tr>${u.map(x => `<tr><td>${esc(x.username)} <span class="mut">${esc(x.full_name)}</span></td><td><select data-ur="${x.id}" aria-label="${esc(x.username)} role"><option value="user" ${x.role === 'user' ? 'selected' : ''}>user</option><option value="admin" ${x.role === 'admin' ? 'selected' : ''}>admin</option></select></td><td><span class="status-chip ${x.active ? '' : 'pending'}">${x.active ? 'active' : 'disabled'}</span></td><td><button class="${x.active ? 'bad' : ''}" data-ut="${x.id}" data-a="${x.active ? 0 : 1}">${x.active ? 'Disable' : 'Enable'}</button> <button data-upw="${x.id}">Reset password</button></td></tr>`).join('')}</table></div></section>`; },
+  audit: async () => { const a = await api('GET', '/api/audit'); return `${UI.header('Audit log', 'A record of activity and changes in your workspace.')}<section class="card table-card"><div class="card-heading">${UI.icon('audit')}<h2>Recent activity</h2></div><div class="scroll" role="region" aria-label="Audit log" tabindex="0"><table><tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr>${a.map(x => `<tr><td>${esc(x.at)}</td><td>${x.user_id}</td><td>${esc(x.action)}</td><td class="mut">${esc((x.detail || '').slice(0, 120))}</td></tr>`).join('')}</table></div>${a.length ? '' : UI.state('No activity yet', 'Workspace activity will appear here.')}</section>`; }
+};
+const describe = i => itemDescription(i,i.result).paragraph;
+const ADMIN = ['pricing', 'workbookRates', 'panelStandard', 'plates', 'catalog', 'clients', 'users', 'audit', 'documentSettings'], LBL = { new: 'New quote', history: 'History', pricing: 'Pricing', workbookRates: 'Workbook rates', panelStandard:'Panel standard', plates: 'Plates', catalog: 'Breakers', clients: 'Clients', users: 'Users', audit: 'Audit', documentSettings:'Document settings' };
+
+
+export { view, describe, ADMIN, LBL };

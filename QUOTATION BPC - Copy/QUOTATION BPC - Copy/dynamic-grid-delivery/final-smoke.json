@@ -1,0 +1,288 @@
+{
+  "widths": [
+    360,
+    768,
+    1440
+  ],
+  "horizontalScrollPositions": [
+    0,
+    900
+  ],
+  "labels": [
+    {
+      "width": 360,
+      "scroll": 0,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 41,
+          "right": 69.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 41,
+          "right": 95.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 33,
+          "right": 125.03125,
+          "top": 348.09375,
+          "bottom": 392.09375,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 133.03125,
+          "right": 240.203125,
+          "top": 348.09375,
+          "bottom": 392.09375,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 182.078125,
+          "right": 312,
+          "top": 400.09375,
+          "bottom": 444.09375,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "scroll": 900,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 40,
+          "right": 68.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 40,
+          "right": 94.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 33,
+          "right": 125.03125,
+          "top": 348.09375,
+          "bottom": 392.09375,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 133.03125,
+          "right": 240.203125,
+          "top": 348.09375,
+          "bottom": 392.09375,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 182.078125,
+          "right": 312,
+          "top": 400.09375,
+          "bottom": 444.09375,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scroll": 0,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 57,
+          "right": 85.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 57,
+          "right": 111.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 49,
+          "right": 141.03125,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 149.03125,
+          "right": 256.203125,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 574.078125,
+          "right": 704,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "scroll": 900,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 56,
+          "right": 84.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 56,
+          "right": 110.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 49,
+          "right": 141.03125,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 149.03125,
+          "right": 256.203125,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 574.078125,
+          "right": 704,
+          "top": 483.140625,
+          "bottom": 527.140625,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scroll": 0,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 337,
+          "right": 365.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 337,
+          "right": 391.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 329,
+          "right": 421.03125,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 429.03125,
+          "right": 536.203125,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 1230.078125,
+          "right": 1360,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scroll": 900,
+      "labels": [
+        {
+          "text": "MAIN",
+          "left": 336,
+          "right": 364.484375,
+          "visible": true
+        },
+        {
+          "text": "BRANCHES",
+          "left": 336,
+          "right": 390.3125,
+          "visible": true
+        }
+      ],
+      "controls": [
+        {
+          "label": "Add branch row",
+          "left": 329,
+          "right": 421.03125,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        },
+        {
+          "label": "Add five branch rows",
+          "left": 429.03125,
+          "right": 536.203125,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        },
+        {
+          "label": "Clear all branches",
+          "left": 1230.078125,
+          "right": 1360,
+          "top": 483.046875,
+          "bottom": 527.046875,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "cache": {
+    "name": "bradsmart-v16-dynamic-breaker-rows",
+    "present": true,
+    "breakerRows": true,
+    "stickyLabels": true
+  },
+  "offlineReload": true,
+  "filledBranches": 3,
+  "restoredVisibleBranches": 4,
+  "unitPrice": 31840,
+  "consoleErrors": 0
+}

@@ -1,0 +1,29 @@
+{
+  "pypdf": "7.0.1",
+  "fixtures": [
+    {
+      "name": "fixture-three-types",
+      "pages": 1,
+      "textExtractable": true,
+      "strictParse": true,
+      "savedValuesMatch": true,
+      "approvedTemplate": true
+    },
+    {
+      "name": "fixture-45-lines",
+      "pages": 4,
+      "textExtractable": true,
+      "strictParse": true,
+      "savedValuesMatch": true,
+      "approvedTemplate": true
+    },
+    {
+      "name": "fixture-provisional",
+      "pages": 1,
+      "textExtractable": true,
+      "strictParse": true,
+      "savedValuesMatch": true,
+      "approvedTemplate": true
+    }
+  ]
+}

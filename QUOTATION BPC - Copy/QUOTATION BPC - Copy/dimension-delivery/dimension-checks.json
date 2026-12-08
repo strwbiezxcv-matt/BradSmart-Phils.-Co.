@@ -1,0 +1,263 @@
+{
+  "samples": [
+    {
+      "type": "enclosure",
+      "ui": 116555,
+      "engine": 116555
+    },
+    {
+      "type": "pullbox",
+      "ui": 16850,
+      "engine": 16850
+    },
+    {
+      "type": "specialFab",
+      "ui": 600,
+      "engine": 600
+    },
+    {
+      "type": "panelboard",
+      "ui": 8265,
+      "engine": 8265
+    }
+  ],
+  "dynamic": [
+    {
+      "type": "enclosure",
+      "input": {
+        "kind": "ENCLOSURE",
+        "nema": "NEMA 12",
+        "w": 1100,
+        "h": 1999,
+        "d": 600,
+        "plate": "G.I. 2.0mm ( ga # 14 )"
+      },
+      "ui": 104025,
+      "engine": 104025
+    },
+    {
+      "type": "enclosure",
+      "input": {
+        "kind": "ENCLOSURE",
+        "nema": "NEMA 12",
+        "w": 1100,
+        "h": 2000,
+        "d": 600,
+        "plate": "G.I. 2.0mm ( ga # 14 )"
+      },
+      "ui": 116555,
+      "engine": 116555
+    },
+    {
+      "type": "enclosure",
+      "input": {
+        "kind": "ENCLOSURE",
+        "nema": "NEMA 12",
+        "w": 1200,
+        "h": 2000,
+        "d": 600,
+        "plate": "G.I. 2.0mm ( ga # 14 )"
+      },
+      "ui": 122555,
+      "engine": 122555
+    },
+    {
+      "type": "enclosure",
+      "input": {
+        "kind": "ENCLOSURE",
+        "nema": "NEMA 12",
+        "w": 1100,
+        "h": 2000,
+        "d": 650,
+        "plate": "G.I. 2.0mm ( ga # 14 )"
+      },
+      "ui": 119565,
+      "engine": 119565
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( SCREW TYPE COVER)",
+        "h": 1999,
+        "w": 300,
+        "d": 250,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 15080,
+      "engine": 15080
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( SCREW TYPE COVER)",
+        "h": 2000,
+        "w": 300,
+        "d": 250,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 15520,
+      "engine": 15520
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( SCREW TYPE COVER)",
+        "h": 2200,
+        "w": 400,
+        "d": 250,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 19675,
+      "engine": 19675
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( SCREW TYPE COVER)",
+        "h": 2200,
+        "w": 300,
+        "d": 300,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 18280,
+      "engine": 18280
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( HINGED TYPE COVER)",
+        "h": 1999,
+        "w": 300,
+        "d": 250,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 17285,
+      "engine": 17285
+    },
+    {
+      "type": "pullbox",
+      "input": {
+        "nema": "NEMA 1 ( HINGED TYPE COVER)",
+        "h": 2000,
+        "w": 300,
+        "d": 250,
+        "plate": "",
+        "finish": "POWDER COATED FINISHED"
+      },
+      "ui": 19815,
+      "engine": 19815
+    }
+  ],
+  "validation": [
+    {
+      "item": 1,
+      "field": "h",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 1,
+      "field": "w",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 1,
+      "field": "d",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 2,
+      "field": "h",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 2,
+      "field": "w",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 2,
+      "field": "d",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 3,
+      "field": "h",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    },
+    {
+      "item": 3,
+      "field": "w",
+      "clear": "blocked and excluded",
+      "restore": "pass"
+    }
+  ],
+  "responsive": [
+    {
+      "width": 360,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "pass": true
+    }
+  ],
+  "online": {
+    "ui": [
+      109385,
+      15200,
+      600,
+      8570,
+      0
+    ],
+    "server": [
+      109385,
+      15200,
+      600,
+      8570,
+      0
+    ]
+  },
+  "offline": {
+    "ui": 104025,
+    "server": 104025
+  },
+  "consoleErrors": 0,
+  "standardUserTabs": [
+    "new",
+    "history"
+  ]
+}

@@ -1,0 +1,1004 @@
+[
+  {
+    "path": "fixtures/cable-component-inputs.json",
+    "bytes": 74506,
+    "sha256": "5b115d1af425acfc308f1f1dc6b28cba6fcd9738971eec74368c0e535ad392a5",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "fixtures/cable-component-oracle.json",
+    "bytes": 111656,
+    "sha256": "628a32b93e9ba40fd0e566a236782a5c0379fff3569aff23a0da3354397dcd41",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "fixtures/cable-inputs.json",
+    "bytes": 5192195,
+    "sha256": "41b44707407b2deb004a021421f5ebb0e2e6242f3c7c5ae4594378cdcb406414",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "fixtures/cable-oracle.json",
+    "bytes": 18103626,
+    "sha256": "20e56d0c85f99a2f2d45294ba55a11fdc5a8159aa69d39641c5416efe5f056d9",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "fixtures/panel-inputs.json",
+    "bytes": 4300690,
+    "sha256": "96583a7ec3a7de08966f16103b95645267949a8d3e1b221a26c83caf2a73f16e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "fixtures/panel-oracle.json",
+    "bytes": 5750867,
+    "sha256": "8c01e8a98e5f721abc106c9da62aae4e0986c2ef81253a8164c1843f6bd6e52a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/baseline/app.js",
+    "bytes": 46781,
+    "sha256": "ccf1848539c9c14b3266e79e679ea9719516171e5f0db399319c61e89b57ef98",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/baseline/engine.js",
+    "bytes": 8467,
+    "sha256": "c3ef72adfcbeeb73932c0474b3e58d9434e649125d337c853e1167a114162bee",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/baseline/server.js",
+    "bytes": 17160,
+    "sha256": "ec760085969f8a7f30a3c4d034bfb0ee71e4e2f57c722da859335e4a8d569ba8",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/baseline/workbook-calculators.js",
+    "bytes": 12363,
+    "sha256": "b3e7ed0ad00289dfc43cc037b73b38ed300271487624a35b88113c45821daee6",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/browser-results.json",
+    "bytes": 835,
+    "sha256": "5b0835670183ccec123d114838016278dc823b416f754f1dc97af477e51ad243",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/browser-test.log",
+    "bytes": 254,
+    "sha256": "e455121169c8c0a47d2e4345d396addd7577b304691aedd8c255a689bec0291b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-components-expected-errors.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-components-results.csv",
+    "bytes": 10602,
+    "sha256": "18984cb7ec8fec47557e8eaed9ac70f14d36cefd179b52e455c44150774764bd",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-components-summary.json",
+    "bytes": 139,
+    "sha256": "80e121281cb8692bd198d194f514c4e17b6bd22a8fdabfcb12f6c75d01b0b431",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-expected-errors.json",
+    "bytes": 14838,
+    "sha256": "2c40c967dba1b979f5dca3a00e26d6b6061ff39f32f39b515d458653820dc0de",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-matrix.json",
+    "bytes": 1672,
+    "sha256": "0844100c083365965d0e6bb1036d4eac702ca72a0df3cddcde4f118627eb6ebb",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-results.csv",
+    "bytes": 4573177,
+    "sha256": "233cf3ceb9881e04c82f94b6d633f3b295dc3c84c645955d05eb63ae3eb840ec",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-summary.json",
+    "bytes": 164,
+    "sha256": "004493e02ad02e16299e5128504f69407d8013c45fcb6ce8ee243207c3c20fb7",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-test.log",
+    "bytes": 348,
+    "sha256": "0bcf0ae864defd76fc16bd61a034c24c6149147c126678d2fe7b5c8afe5ba702",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cable-workbook-cell-appendix.md",
+    "bytes": 42503,
+    "sha256": "e89fac9b0514d02150b7bcf4caa816ace0bfbaed4d9294173bb583d4f2d6eac3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-0.jsonl.gz",
+    "bytes": 18788146,
+    "sha256": "440b56e7fc7a8cf06b1c7161ffb8f1a2a72e1ad71ef78ae7b3918e77c32d16e1",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-1.jsonl.gz",
+    "bytes": 18926232,
+    "sha256": "b6afbb3d3a193a1375c7d72048426ae111b4262ef1290417c89e5459481e152d",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-2.jsonl.gz",
+    "bytes": 18752398,
+    "sha256": "8f2939741d4e69adc978fb1f94dde1d86dd63ebfe2d8f6861310b3cb8615cdfc",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-3.jsonl.gz",
+    "bytes": 18858465,
+    "sha256": "922eb5d0dfb02fa7cfae44113e9b8e03af18c26896d4b08ae62519593609c621",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-4.jsonl.gz",
+    "bytes": 18968662,
+    "sha256": "f6fd5177369ebe3d24b4ab560ae1d325f75f021c3a0fd472ccbfcc722fbfb36e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-5.jsonl.gz",
+    "bytes": 19055268,
+    "sha256": "4640544d28bbbaaa62cac025b672d818f4a7a3a9203474a54d41f61c9167c587",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/oracle-run-summary.json",
+    "bytes": 3025,
+    "sha256": "69acad4774a9b5b9453de27a6bbf5d9413d22d487bfd801b9ba424da6d0a3894",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/plan.json",
+    "bytes": 3345,
+    "sha256": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/progress.json",
+    "bytes": 67,
+    "sha256": "d6b87e5ebbe59a9d377a0cbeb42ba88c4175b2b714381085d6e69b019a799679",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-0.csv.gz",
+    "bytes": 17465710,
+    "sha256": "10232dfa30ceb7deb098225cd63f1138b288a4911930c5b760115d4cab6645d0",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-1.csv.gz",
+    "bytes": 17478015,
+    "sha256": "a2c9ac510d7eb9308faa1e39e6f590e84f95979bc4c84661ea5c617978ae816f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-2.csv.gz",
+    "bytes": 17253174,
+    "sha256": "24ee2f9c42772cf4dcdd4c43d266f3b659b45c7896d5db856ff1a9856ffdf524",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-3.csv.gz",
+    "bytes": 17284064,
+    "sha256": "42d2b450159c97e94ebae0044a291e6847fb5456c08a06f403560248b6f7977b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-4.csv.gz",
+    "bytes": 17411726,
+    "sha256": "c4cf3829c512ec5a0f166249f46939808953407001ed316d9c33a081436260d1",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/results-5.csv.gz",
+    "bytes": 17427161,
+    "sha256": "65cc212cda9e939a62c141923601ca52feac33f9983bc6e87eab59e949c3dcb4",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-0.json",
+    "bytes": 404,
+    "sha256": "1091e64344dabd464cec61f2c996818494b7ae5f1573cf94de9ff0c671b2d9cf",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-1.json",
+    "bytes": 404,
+    "sha256": "5ebaf87f2442605c3046bf2fae7b50709f82d16d98cb8208099841d2a1e6743b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-2.json",
+    "bytes": 404,
+    "sha256": "1294c90f8a8f40778f153afb2661a0e48c04d330cfc0c9d05a5afd24892ad6bf",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-3.json",
+    "bytes": 404,
+    "sha256": "3d39f857c0c226397a736c35afd9ecef5400da8df4f813ca3a9abe7aa245dca8",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-4.json",
+    "bytes": 402,
+    "sha256": "bb43df3cec978ebbdcf41c54ef074a8c64cd54c2c4afee416c2389d5f862fb89",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary-5.json",
+    "bytes": 401,
+    "sha256": "b307d79e3b7bc8290f2e98172b1b3abf583115bfc19b53e2b25210fbca21247d",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/cartesian/summary.json",
+    "bytes": 3025,
+    "sha256": "69acad4774a9b5b9453de27a6bbf5d9413d22d487bfd801b9ba424da6d0a3894",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/component-test.log",
+    "bytes": 298,
+    "sha256": "08675c391998830a463ff639ac6de433fd54c99efb9da1399842689ce2d0581b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/legacy-cable-test.log",
+    "bytes": 246,
+    "sha256": "cb20a6ea0d9ae7447450ac11a3adb8991bf1ba229fe9ac12325ee6ea5d1829ff",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/panel-browser-test.log",
+    "bytes": 294,
+    "sha256": "3f1bdbfd0867649758e89520afd5714e76df4c655012ada85d92c30a637c180a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/panel-oracle-results.csv",
+    "bytes": 332658,
+    "sha256": "7cfac98007a72f77ebf4fd31a5692ffdce3156b351e87e656bb6a1a4b14d94e6",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/panel-workbook-cell-appendix.md",
+    "bytes": 110358,
+    "sha256": "79b140a89e5fd4136b63baaf9f95bdaec1853c2f986b33fb7b4faf4f178e96fa",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/README.md",
+    "bytes": 10982,
+    "sha256": "c2620b753a2fe885ca2939fc92d8376633566427ee85db3edc66078f9bed765e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/REPORT.md",
+    "bytes": 5614,
+    "sha256": "8a4984720adf62212cef98569a55b1d3c1509ca7e7a2409b148660728ed0ac0d",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "improvement-delivery/tests.log",
+    "bytes": 12318,
+    "sha256": "6c6fa399da3be45b2debbfea4b04aa52e55440ce839ba6bce8f91c4a5182b148",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "migrate.js",
+    "bytes": 11490,
+    "sha256": "02ce9a56f0879e631f25ed62ab65618eafd6ff8f29bfc62d483e7ec7377cb1df",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "package.json",
+    "bytes": 616,
+    "sha256": "772163a3f01077edd77f4028ec8c79076951408b597983e24fbeafda613a7fb8",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-checks-chrome.json",
+    "bytes": 1023,
+    "sha256": "914b01c285dbe9f5fcb1035c602b1a40396db145ce16390c6cda37255db1cbd4",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-checks-edge.json",
+    "bytes": 1020,
+    "sha256": "9be4e17f3d0700a28514a0c4fec46c59a1cf1a9ac868cdbc417b9e5d96d13f1f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-history.pdf",
+    "bytes": 4542,
+    "sha256": "25dedd77bbc17243e856410a61704555308f91fdb307a007c48f77c18053a1f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-provisional-after-reload.pdf",
+    "bytes": 3588,
+    "sha256": "f356027783e5cb9d7e7e7db8f74b371313d758ca00c4bbc7a5259488137b1616",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-provisional.pdf",
+    "bytes": 3588,
+    "sha256": "f356027783e5cb9d7e7e7db8f74b371313d758ca00c4bbc7a5259488137b1616",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-pypdf-checks.json",
+    "bytes": 699,
+    "sha256": "bb518f7f77f1cfe5439d7e96cf04314a5709829fa899a683f720d0c9ce89f55d",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-saved-network-fallback.pdf",
+    "bytes": 4542,
+    "sha256": "25dedd77bbc17243e856410a61704555308f91fdb307a007c48f77c18053a1f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-saved-offline.pdf",
+    "bytes": 4542,
+    "sha256": "25dedd77bbc17243e856410a61704555308f91fdb307a007c48f77c18053a1f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-saved-quote.json",
+    "bytes": 7655,
+    "sha256": "8c986b5c823a697a944f5116857ae4d875a3b0bfa3230604cf00c614c5427788",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-saved-success.pdf",
+    "bytes": 4542,
+    "sha256": "25dedd77bbc17243e856410a61704555308f91fdb307a007c48f77c18053a1f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-synced-quote.json",
+    "bytes": 1295,
+    "sha256": "e53eba19dd7bde1788a235f4e63025b1f87ba825382f0d0cfc84a7fca49a0040",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/browser-synced.pdf",
+    "bytes": 3480,
+    "sha256": "540e850f980b021dac6acccd54bac38c86ddb8c1e114e62478672a0e7ef57573",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-45-lines.pdf",
+    "bytes": 31634,
+    "sha256": "c05ba38365642b90adb598dc06662aacab816cd60496b24d684f889cd28c701c",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-45-lines.txt",
+    "bytes": 6397,
+    "sha256": "10bd652f8a950ae3c0f18cc0b446d380e0772c2b105567dfe9c5c70533930050",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-provisional.pdf",
+    "bytes": 4634,
+    "sha256": "ebadccb47dee437a9aa313c1fe29c4214d9d9241177506befc6410c80b91aa39",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-provisional.txt",
+    "bytes": 764,
+    "sha256": "e9ea90460e091d04b13fdcce0525f92f43a095cf648497d9cd14036dede5aeee",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-three-types.pdf",
+    "bytes": 4527,
+    "sha256": "b8230dae5f25eb7658c348fd833fe10083b16b2024b4120480bf17128e2be804",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/fixture-three-types.txt",
+    "bytes": 715,
+    "sha256": "e98a2035a29507a5f3ee230168ef77b89aa7e8c1f7341f92a5bc2a54b9bffdcb",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/native-reader-checks.json",
+    "bytes": 734,
+    "sha256": "de846ef0f03068fa8a54e15ccc4dc142c01150b717399c92f2494542f2505528",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/pdf-fixtures.json",
+    "bytes": 27395,
+    "sha256": "2101bae907f34efaa2217f26ca8d23d59cbf5bc8dca6a70dc5be1158c2444f4e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/pypdf-checks.json",
+    "bytes": 436,
+    "sha256": "7e9fb376d73051c8077a8049162c30f977b6cb14978a5cba088516f8b8b7528e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-chrome-fixture-45-lines.png",
+    "bytes": 68647,
+    "sha256": "e2180409d8816f3c184933ddf667e063aa14298955218dc570940ece47c5fafb",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-chrome-fixture-three-types.png",
+    "bytes": 37584,
+    "sha256": "7ebef4be5b9e804c3fee40fa3a3416a99ea31c1a4c68e780f61d14322b31facd",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-chrome.png",
+    "bytes": 38301,
+    "sha256": "9b43e9f8b34c57d12a816b419f384a867d22b328af1c7742d38326d090fb147b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-edge-fixture-45-lines.png",
+    "bytes": 42304,
+    "sha256": "a036e53251557e7999c0124b287c6817702c91e9a99a8c8d75b07d41456f2b16",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-edge-fixture-three-types.png",
+    "bytes": 42273,
+    "sha256": "303d31e894e4e7409267ae0aecf03453b6ea0e442d99fef3b90a8575e4fecd22",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/reader-edge.png",
+    "bytes": 42603,
+    "sha256": "75c1c0c794ec0b12bcf2ecf4075ec94ba8376ed394dfbe849d4f8c6e258f527b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "pdf-delivery/saved-quote-export.png",
+    "bytes": 71362,
+    "sha256": "a91d45994ec1ce8b60b4033c0a1f415ec34d9eb911f5c9fe73a9c5989f51e6e4",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/app.js",
+    "bytes": 18965,
+    "sha256": "56393bd52b8fac72a68335ec407424c64e2e3c7426d16e5ea9f9658dd2774514",
+    "status": "changed"
+  },
+  {
+    "path": "public/engine.js",
+    "bytes": 8467,
+    "sha256": "c3ef72adfcbeeb73932c0474b3e58d9434e649125d337c853e1167a114162bee",
+    "status": "unchanged"
+  },
+  {
+    "path": "public/icon.svg",
+    "bytes": 260,
+    "sha256": "061c0efb0bac3743cfbfdfbc2d891ff69672a9f83e4a8989e52999a8ee1b6ed9",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/index.html",
+    "bytes": 3716,
+    "sha256": "f7885f6d5db92a1e8a8c3171474158f84720349b10a06f3f9325d29b2c2df563",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/manifest.webmanifest",
+    "bytes": 267,
+    "sha256": "cd2b38c321eff9838ca6bf0ef15528fdab454f81e8a0cbbed2ef35eb3e883dff",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/modules/api.js",
+    "bytes": 1834,
+    "sha256": "b3e3e3d99ac94ee94960c70f56364e325e0433b92e979f73d5fffe59ae3bd82d",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/fields.js",
+    "bytes": 5409,
+    "sha256": "2d3c9f3b07d3641cb5478b6565a01b00241aec6c1e3ad54d43a844cd17478310",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/format.js",
+    "bytes": 329,
+    "sha256": "baf19ee4f350b53a49ccf5dd262b7df1dab3d57cc2b75889d1c4efe517a97c3e",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/item-cards.js",
+    "bytes": 5224,
+    "sha256": "1b607da8cba31655ea91bd7a92779ae09d90fdfa5f84c1ee7dbf4aaed297e291",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/products.js",
+    "bytes": 3590,
+    "sha256": "e0f2de0efb0611a0a0dd6370d6dcffc4bb7f86653d57671bb05173d91e418f31",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/state.js",
+    "bytes": 786,
+    "sha256": "b922127da01c79925015ddf3c90866e7d59572a2d3d3588118e8a21fb4b19b5b",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/status.js",
+    "bytes": 4467,
+    "sha256": "fccbcd4509a6471d96bc502965fb932c3b11ea153100506aabe53a1fb219e527",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/ui-hooks.js",
+    "bytes": 194,
+    "sha256": "0f8c72710205bb748e8ff5ad5799d7441e10810d05d56a4f851431df320d4e4b",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/validation.js",
+    "bytes": 2787,
+    "sha256": "018f5d2a760e9ce8784ac6c936a928edcdde208eab3dc8355bae6dce1dc4fdfc",
+    "status": "new"
+  },
+  {
+    "path": "public/modules/views.js",
+    "bytes": 16330,
+    "sha256": "6c9fab8655c8a528ee2d89ef41a9e86062ed1ac4604f5955059808b52c9f87a9",
+    "status": "new"
+  },
+  {
+    "path": "public/motion.js",
+    "bytes": 6863,
+    "sha256": "4f6db223a8577a86801fad2ca44dc137c21bd28f4cb60cc82338a02473de3b0c",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/pdf.js",
+    "bytes": 27055,
+    "sha256": "0109ed49b898e20ce37373a3f224d16bff85ce6581396f8d09344a0201eaab65",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/quote-status-config.js",
+    "bytes": 371,
+    "sha256": "0b9834f7e839a5cc6a657360332ec521a32fa353961bb42c1c3cbd3c0d6e0118",
+    "status": "new"
+  },
+  {
+    "path": "public/style.css",
+    "bytes": 35070,
+    "sha256": "a1223e62ea88f2bf48386abeac1da124a18d7e3279fa6f5efd0dc411829a1419",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/sw.js",
+    "bytes": 1200,
+    "sha256": "0ba1995f2af87764c12b10ad5eb37ec0a4271c468bfb688f6d89db6e8911c861",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/ui.js",
+    "bytes": 9934,
+    "sha256": "c9e8ff7c62ca41bafaa9442a72b879f6f06bd247d0f7761aea52c231eb0a3ca6",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/workbook-calculators.js",
+    "bytes": 17294,
+    "sha256": "7642fd53d9992db57c5bd9ace2f76b6a9d22648b44f46df1ee27e6725cbc0c70",
+    "status": "changed"
+  },
+  {
+    "path": "public/workbook-data.js",
+    "bytes": 403861,
+    "sha256": "075f1f6a8a09dd74b88f3b0bde4310bd81eca3f22d12f574a13e3721a43750e7",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "public/workbook-runtime.js",
+    "bytes": 9416,
+    "sha256": "7ad57ee72eeaf6f2cc4c94c7527ed71888c7b9fbe7d3a5cfbf9299b274bc1773",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "README.md",
+    "bytes": 10982,
+    "sha256": "c2620b753a2fe885ca2939fc92d8376633566427ee85db3edc66078f9bed765e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "seed.json",
+    "bytes": 614886,
+    "sha256": "fad280b5bfead67daa8a5cbe2bec39e7337a0762d46acac84076c3e6a9de7f1f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "server.js",
+    "bytes": 19349,
+    "sha256": "b4897ee0693a03995c8ef8d090470eb9ff929b1eb921f012340835007c26a390",
+    "status": "changed"
+  },
+  {
+    "path": "start.cmd",
+    "bytes": 345,
+    "sha256": "ff44bf9a5e51b2c21866665bfc4045b3d4d4357ec691073e70f4a599e9db5d44",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_api.js",
+    "bytes": 4179,
+    "sha256": "cb971e189ba2f00b2eec15e633458ea84f329a9ea26ca5a381ccf9f2e52f1472",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_browser.js",
+    "bytes": 7295,
+    "sha256": "89436f5a780db5e216fbbbd4b91a19c507caa3daa8c155707c0c6191a51c5de0",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_cable_oracle.js",
+    "bytes": 3132,
+    "sha256": "7b7052f898c2610a9459c6a6504385982b07f38aeb06cc8e95bc8b14dcf24c9f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_dimensions.js",
+    "bytes": 17014,
+    "sha256": "581de0c8ade35ad8898a668f64a065667229ad8e92d9d4c4c6b8362ffec17e37",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_engine.js",
+    "bytes": 1729,
+    "sha256": "65496acf3f81a584b5efdb6f05b748bd472677f23223e11200bcff14fc2ba3b9",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_improvement_browser.js",
+    "bytes": 11852,
+    "sha256": "50b554c18982263062c726cd22f79c6f0526e592d2780bc835693e0d484dae12",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_legacy_cable.js",
+    "bytes": 1566,
+    "sha256": "21f27b7c743a348ee1ce6d40f7913c46a6b8bca2f399cf6290245b5e1b30a8b8",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_migrate.js",
+    "bytes": 5332,
+    "sha256": "bf12f51c528ea82494124ed05aaccd2d9925150ab26b12408ef4d1351a73c473",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_migrated_history.js",
+    "bytes": 2813,
+    "sha256": "4b4f8cbe03bef4054a714464f15d6efbc9f8d965ed71efd3096a41f8aef3c5ac",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_panel_sizes.js",
+    "bytes": 3614,
+    "sha256": "30bb3c0f931d5ded16b91e4a814172f52b172dc68c94bde85c6bf7fed6fb01ca",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_panel_sizes_browser.js",
+    "bytes": 11552,
+    "sha256": "2c5665d4734e21fd809dbe42cd65edd4d2569ab3d3ff939b4c2e8170db27841a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_pdf.js",
+    "bytes": 3211,
+    "sha256": "baa218615d6ea04467f76f1f62790097216c356762da4c214a607e832837e6ac",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_pdf_browser.js",
+    "bytes": 13986,
+    "sha256": "d7211040d388dfed425b83619b430eefbbdb3606593a3baed4fdc02cdc749833",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_refinement.js",
+    "bytes": 23845,
+    "sha256": "a1864ad7cbe71c2b01d2c6f5c7a339d3081620bd91ee04f9e0adeb03fdd781d0",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_status.js",
+    "bytes": 5060,
+    "sha256": "9755750cff9b44823fcd4ca9732d8c3dea1996c717a6e9836e495d9124614726",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_visual.js",
+    "bytes": 13775,
+    "sha256": "d986db343d1c16cd5b66be360d4ae2e721a13eaf94ca8d42ea8c13ccfa8fb270",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "test_workbook.js",
+    "bytes": 4332,
+    "sha256": "79406ab49d313d93d4fa4088fddb2ef5bed922bf36ad58f46d390e0a0f1e5ebd",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/backup-db.js",
+    "bytes": 852,
+    "sha256": "fd76b017b52cfdde7ef3562ddba8f27bb0f6c7bf0bb0020e40417a94127899d8",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/browser-harness.js",
+    "bytes": 3325,
+    "sha256": "506215915fa445c41ee74e7b63a25381dd10a015d5ef660034a6c2c16f62b830",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/build-pdf-metrics.js",
+    "bytes": 2384,
+    "sha256": "7ba22e350207a665cfcc5130caadceeb16518995a27a4bbba0fe5298264a2a12",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/build-workbook.js",
+    "bytes": 1916,
+    "sha256": "fe44f4d3354c8f79fb31945c8dbe2b4c6a895ed254592c7d26d218e34076ded1",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/cable-cartesian-plan.js",
+    "bytes": 1227,
+    "sha256": "867c4ed3a4005295143b7930ef0247bc289108949fbac01f803ee28c8a2887ee",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/cable-cartesian-verify.js",
+    "bytes": 5870,
+    "sha256": "91356e76610ad3cd0dcd6035a55eb1b5ade82b7914e3c9bc8f17a71db0dd2f7f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/cable-cartesian-worker.py",
+    "bytes": 7156,
+    "sha256": "8acd71cd5ea0221fe54a1abbaec594ffe5c98482cf54117ba75fb400c6a57801",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/cable_oracle_support.py",
+    "bytes": 2754,
+    "sha256": "03752dc839ef0c6b44f6ada27017dd2bd35ec55748ec36adc4112de44d79dd7a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-browser-pdfs.py",
+    "bytes": 2095,
+    "sha256": "d6e804a838aeaad233b59fceec6ecde0ab6e445e261641d894b2a0d4335db181",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-dimension-contract.js",
+    "bytes": 2144,
+    "sha256": "b1f7eeaf2421e3f1acf932b40e280f506643446fc16452bcd607f4b835da24eb",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-pdf-contract.js",
+    "bytes": 1611,
+    "sha256": "7ba2413fac17ff8ff9a4bfadb3cfc02a907d4d0dd9744fcf8a3ede67b76a0ce5",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-pdf-readers.js",
+    "bytes": 3643,
+    "sha256": "89417f1255178e27f23623837a47f4082591abc3d3773314f856680c04901406",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-pdfs.py",
+    "bytes": 2345,
+    "sha256": "a123b601226cfba1bbbf8e7aed84be5df28d10839d9be8f37eb603f6db7a5642",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-refinement-contract.js",
+    "bytes": 1316,
+    "sha256": "ff07ff96d97abe422bf15000e20443b8d39dde116e26b7aa4ba55673a8d71af9",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-text-contrast.js",
+    "bytes": 1634,
+    "sha256": "5ceb34d3b5578f6ad75aab11721242e61146a0f88f22e56288a03469720bb681",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/check-visual-contract.js",
+    "bytes": 3257,
+    "sha256": "e3d82c5f117e49d2843766320bce8adcda2fe4fbcb03c7321326113c2bbaed18",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/create-dimension-browser-test.js",
+    "bytes": 575,
+    "sha256": "40717719cbecd4c84f8acbe95ce1e02c4ddd68da42831b32cbf0d8e5ecc2d8c4",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/create-pdf-browser-test.js",
+    "bytes": 1303,
+    "sha256": "3e9dca86edcf0454db3d87825cd33fcd945472e31a4417e47654bb1350b0a379",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/create-refinement-test.js",
+    "bytes": 1584,
+    "sha256": "45e7f3c60ce7b2a1f34c5fa2203e9f144dc31edf00b1a673c4c4742d219cce3a",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/create-visual-browser-test.js",
+    "bytes": 675,
+    "sha256": "232d51c81ba0e411dc558219403dbf1bcede51b992cdcb1d7f44934f2cd45d0e",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/dimension-browser-body.txt",
+    "bytes": 13754,
+    "sha256": "688a09b7fa00e50057aac641ffc7bf9c11cb89e7891ee1236de5b8475ec2b912",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/expanded-workbook.json",
+    "bytes": 4874809,
+    "sha256": "05b1cddacb4bf514b25a485b02280e7fd22b1e46dc685379e913f49fcdcb9763",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/extract-workbook.js",
+    "bytes": 2922,
+    "sha256": "b5e916caa818e3ef0ef8727ec5aa14abea9829590aa79ceb6a5caa826cacb369",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/Helvetica-Bold.afm",
+    "bytes": 69269,
+    "sha256": "8b697881c8ee617a177f6f2e2bbc88570b9fd2b9f0e89ecfc0f5507878f988fc",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/Helvetica.afm",
+    "bytes": 74292,
+    "sha256": "db772f2830fb6d000907791d8d26a12524d96943a9a739e520ee855c6b25c96f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-dimension-update.js",
+    "bytes": 7657,
+    "sha256": "c4591d8a20b1264864d836aca9d6ab40edd9379c6b5b3eb2befb9059e120239c",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-improvements.py",
+    "bytes": 9371,
+    "sha256": "00c181230ca8a0c70897c36da9716d466d2af22d03ee874bc3f2974235c9d6f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-panel-size.js",
+    "bytes": 15559,
+    "sha256": "d8b8c847591dcf5beed77b551274ce058af44e6b997ceaf955ba99ff531fc492",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-pdf-update.js",
+    "bytes": 9622,
+    "sha256": "bab4125782d4636677e0885a39a7b236a5c9edbecc7c26f025c173b1ee2b82d1",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-redesign.js",
+    "bytes": 5950,
+    "sha256": "25df01cc24daf0e7c7cd9c37a1c6e7e2fb4c2d9d70f733cbb7bfcf848dbad1bb",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/package-refinement.js",
+    "bytes": 8493,
+    "sha256": "0ba3fd4fe7979384a9530b384b9693401a373f63d6a79bbadcb8afc40a810a1d",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/panel-oracle.py",
+    "bytes": 8278,
+    "sha256": "27dd42bcb3db5be75ebc041ae8a28715333bb5d5b27c11a54152ae66f7939089",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/pdf-browser-body.txt",
+    "bytes": 10496,
+    "sha256": "f83f472ad44067bdb784f3b6f461503c832810a5d4945aed16b4efc36297c174",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/prepare-cable-cases.js",
+    "bytes": 2705,
+    "sha256": "70556a70d8bc64e68ab2870870fd1ac756f4ef96ea8f726ddd1e41f390a03866",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/prepare-cable-component-cases.js",
+    "bytes": 941,
+    "sha256": "f2a4847868262a2828f10694478e9ae1e7f3e3b215c51bb106262374ea9f89f3",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/prepare-panel-cases.js",
+    "bytes": 2859,
+    "sha256": "be813bed62bfaf52009b6280c4d4a62f026277bbe62db8cd9fc881aa07c4fa91",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/refinement-browser-body.txt",
+    "bytes": 6456,
+    "sha256": "62121356e150cba1308a6301880b5ddcb3dff46cf46ad3280c226efb376028d9",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/run-cable-cartesian.js",
+    "bytes": 2834,
+    "sha256": "9078210a7d3d85c146fc04cc72a0810fc1bb6e249e36c2eb9f6076958795a56f",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/test-all.js",
+    "bytes": 1412,
+    "sha256": "9f21eb33a045a13fbf305681bff6181c1de4cdc714976dd31104dc08dec95d8b",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/visual-browser-body.txt",
+    "bytes": 10619,
+    "sha256": "5f60350daa9445aea78c80b9d4478394be7ea6e5d1ead9648ba687d718ec58ce",
+    "status": "included source/reference/evidence"
+  },
+  {
+    "path": "tools/workbook.json",
+    "bytes": 4812416,
+    "sha256": "7185397fe88cfa62d7ad39c07b39a2a053219629bbf948dbf0f830de4d403b1b",
+    "status": "included source/reference/evidence"
+  }
+]

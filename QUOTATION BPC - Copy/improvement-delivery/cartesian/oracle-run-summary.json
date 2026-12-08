@@ -1,0 +1,92 @@
+{
+  "scope": "Full Cartesian matrix",
+  "workers": 6,
+  "smokeLimit": 0,
+  "cases": 3110400,
+  "comparisons": 18544896,
+  "expectedErrors": 19584,
+  "mismatches": 0,
+  "worstRelativeDifference": 6.507816918454375e-16,
+  "workerFailures": 0,
+  "complete": true,
+  "summaries": [
+    {
+      "worker": 0,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3081024,
+      "expectedErrors": 4896,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.507816918454375e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    },
+    {
+      "worker": 1,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3081024,
+      "expectedErrors": 4896,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.307527495258056e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    },
+    {
+      "worker": 2,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3081024,
+      "expectedErrors": 4896,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.147535173787199e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    },
+    {
+      "worker": 3,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3081024,
+      "expectedErrors": 4896,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.225514314804154e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    },
+    {
+      "worker": 4,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3110400,
+      "expectedErrors": 0,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.0867080721224005e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    },
+    {
+      "worker": 5,
+      "workers": 6,
+      "cases": 518400,
+      "comparisons": 3110400,
+      "expectedErrors": 0,
+      "mismatches": 0,
+      "worstRelativeDifference": 6.020186201220499e-16,
+      "diagnostics": [],
+      "sourceHash": "72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf",
+      "planHash": "ff02fbfa5b04c81ae6bea2910c806f195ada6f13694b7c3ec108433104f3184a",
+      "oracle": "LibreOffice 26.8.2.2 (UNO)"
+    }
+  ]
+}

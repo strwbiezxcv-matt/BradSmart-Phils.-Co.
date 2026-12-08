@@ -1,0 +1,24 @@
+--- before/server-extensions.js
++++ after/server-extensions.js
+@@ -103,7 +103,7 @@
+    if(['panelboard','breakerBusbar'].includes(item.type)){
+     const branches=item.input.branches||[];if(!Array.isArray(branches)||branches.length>18)throw httpErr(400,'The workbook supports at most 18 branch rows');
+     if(item.input.main&&Number(item.input.main.qty??1)!==1)throw httpErr(400,'Main breaker quantity must be 1');
+-    for(const breaker of [item.input.main,...branches])if(breaker){const qty=Number(breaker.qty??1);if(!Number.isFinite(qty)||qty<=0)throw httpErr(400,'Breaker quantity must be positive');if(rowUnpriced(breaker))hasMissing=true;}
++    for(const breaker of [item.input.main,...branches])if(breaker){const panelBranch=item.type==='panelboard'&&breaker!==item.input.main,qty=Number(breaker.qty??(panelBranch?0:1));if(!Number.isFinite(qty)||(panelBranch?qty<0:qty<=0))throw httpErr(400,panelBranch?'CB PCS must be zero or positive':'Breaker quantity must be positive');if(rowUnpriced(breaker))hasMissing=true;}
+    }
+   }
+   if(hasMissing&&b.confirm_unpriced!==true)throw httpErr(400,'Confirm the unpriced breakers before saving. Their source net price is zero.');
+@@ -121,7 +121,11 @@
+    const lineIds=new Set(),pricingItems=b.items.map((item,index)=>{
+     const lineId=item.input.document_line_id||parent?.items[index]?.input.document_line_id||(parent?.items[index]?'legacy-position-'+parent.items[index].pos:crypto.randomUUID());
+     if(typeof lineId!=='string'||!/^[A-Za-z0-9._-]{1,100}$/.test(lineId)||lineIds.has(lineId))throw httpErr(400,'Quotation line identities must be unique');lineIds.add(lineId);
+-    return {...item,input:{...item.input,document_line_id:lineId}};
++    const input={...item.input,document_line_id:lineId};
++    // A modeled panel branch with no CB PCS is retained for row-21 sizing.
++    // Normalize before the unchanged shared catalog/re-pricing path defaults qty.
++    if(item.type==='panelboard')input.branches=(input.branches||[]).map(row=>row?{...row,qty:row.qty??0}:row);
++    return {...item,input};
+    });
+   return tx(()=>{
+    const duplicate=q1('SELECT id FROM quotes WHERE uuid=?',b.uuid);if(duplicate)return enhanced(duplicate.id,user);

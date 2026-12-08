@@ -1,0 +1,11 @@
+{
+  "grid": "032ee9ee9b34ddd9f1b7a540a190871b66328a9abbdb872251b833b0709c9f6e",
+  "fields": "70a860edb322c0f9923b3dfa4b44a3acaa45c213fc09e69d1661174ba8bc1ac1",
+  "capturedFiles": [
+    "api.js",
+    "app.js",
+    "breaker-grid.js",
+    "fields.js",
+    "validation.js"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "quotation-builder",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Offline electrical quotation calculators matching the source workbook",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tools/test-all.js",
+    "test:browser": "node test_browser.js",
+    "test:improvements": "node test_improvement_browser.js",
+    "test:panels": "node test_panel_sizes_browser.js",
+    "test:pdf": "node test_pdf_browser.js",
+    "test:documents": "node test_documents.js",
+    "test:details": "node test_details.js",
+    "test:seven": "node test_seven_browser.js",
+    "test:template": "node test_seven_pdf.js",
+    "test:cartesian": "node tools/run-cable-cartesian.js --workers 6 --replay",
+    "backup": "node tools/backup-db.js"
+  }
+}

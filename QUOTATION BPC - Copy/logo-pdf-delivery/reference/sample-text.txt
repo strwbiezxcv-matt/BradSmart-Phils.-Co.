@@ -1,0 +1,114 @@
+PAGE 1
+REF. NO. : BPC2026 - J439
+NOTE :
+Sir/Ma'am: 
+MAIN/BRS QTY AT/AF POLE VOLTAGE KAIC TYPE BREAKER
+MAIN : 1 60AT/100AF 3P 400V 15KAIC MCCB EZC100N3060
+BRANCHES : 8 20AT/63AF 1P 230V 10KAIC MCB A9F74120
+8 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+MAIN : 1 100AT/100AF 3P 400V 30KAIC MCCB EZC100H3100
+BRANCHES : 1 80AT/125AF 1P 230V 10KAIC MCB A9N18357
+1 63AT/63AF 1P 230V 10KAIC MCB A9F74163
+12 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+6 20AT/63AF 1P 230V 10KAIC MCB A9F74120
+MAIN : 1 75AT/100AF 3P 400V 30KAIC MCCB EZC100H3075
+BRANCHES : 1 40AT/63AF 1P 230V 10KAIC MCB A9F74140
+15 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+4 20AT/63AF 1P 230V 10KAIC MCB A9F74120
+MAIN : 1 100AT/100AF 3P 400V 15KAIC MCCB EZC100N3100
+BRANCHES : 2 32AT/63AF 3P 400V 10KAIC MCB A9F84332
+1 40AT/63AF 1P 230V 10KAIC MCB A9F74140
+2 80AT/125AF 1P 230V 10KAIC MCB A9N18357
+1 63AT/63AF 1P 230V 10KAIC MCB A9F74163
+6 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+4 20AT/63AF 1P 230V 10KAIC MCB A9F74120
+MAIN : 1 75AT/100AF 3P 400V 10KAIC MCCB EZC100F3075
+BRANCHES : 6 32AT/63AF 3P 400V 10KAIC MCB A9F84332
+2 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+MAIN : 1 50AT/100AF 3P 380V 10KAIC MCCB EZC100F3050
+BRANCHES : 1 32AT/63AF 3P 400V 10KAIC MCB A9F84332
+1 20AT/63AF 1P 230V 10KAIC MCB A9F74120
+2 32AT/63AF 1P 230V 10KAIC MCB A9F74132
+Total -₱                              
+Less Discount -₱                              
+Grand Total -₱                              
+Quotation - Terms & Conditions
+1. Price Validity: This quotation is valid for five (5) days from the date of issue.
+2. Payment Terms: 50% advance upon purchase order, 50% upon delivery, unless otherwise agreed in writing.
+3. Payment Details: All payments must be deposited to:  Bradsmart Phils Co.  BDO Account No.: 0040-7801-7397
+4. Delivery Timeline: 
+5. Taxes & Duties: GST and other applicable taxes shall be charged extra, in accordance with government regulations.
+6. Scope of Supply: Includes panel fabrication, internal wiring, and testing. Site installation is excluded, unless explicitly stated.
+7. Warranty: (12) month warranty from the date of delivery, covering manufacturing defects only.
+8. Inspection & Testing: Final inspection and standard routine tests shall be conducted at our premises prior to dispatch.
+9. Freight & Packing: a. Packaging is included. / b. Freight and transit insurance are the responsibility of the buyer.
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+1BPB (LL1)
+-                                
+-                                
+November 5, 2026
+We will be happy to supply any further  information  you may need and trust that you call on us to fill your order.
+ITEM QTY UNIT UNIT PRICE
+JECO DEVELOPMENT CORPORATION
+Email Address :
+DESCRIPTION
+Quotation of :
+Attn : 
+Delivery Address
+AMOUNT
+-                                
+-                                
+-                                
+-                                
+ELEV
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+VAT EXCLUSIVE :  
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+2.0 1 assy
+1PB (GF)
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+1.0
+6.0 1
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+ ACCU
+3.0 1 assy
+assy
+5.0 1 assy
+Delivery shall be made within Fifteen (15) working days from the date of purchase order and receipt of advance payment.
+Tin Number :
+4.0 1 assy
+ 2BPB (LL2)
+Fabricated and assembled in NEMA 12 enclosure using G.I.  ( ga # 16 ), w/ neutral bus, w/ grounding bus, w/ rubber, w/ chassis, w/ 
+deadfront, powder coated finished complete w/ universal lugs.
+Project name :
+Tel/No : 
+Note :  One Year Warranty / Supply Only
+1 assy
+2PB (2F)
+
+
+PAGE 2
+10. Cancellation Policy: a. Within 3 days of purchase order: 10% of the total order value.
+b. If materials have been procured or fabrication has started: 30% to 70%, depending on incurred costs.
+c. If production is complete or ready for delivery: up to 100% of the order value. These charges are based on Articles 1170 and 2201 of the Civil Code of the Philippines and represent actual incurred costs and damages.
+11. Ownership: All products remain the property of Bradsmart Phils Co. until full payment is received.
+12. Dispute Resolution: Any dispute arising shall be subject to the jurisdiction of Quezon City and Sta. Maria, Bulacan.
+Technical Standards & Compliance
+A. Compliance: All fabrication and wiring shall conform to the National Electrical Code (NEC) and Philippine Electrical Code (PEC), where applicable.
+B. Components: Only standard and approved components from reputable manufacturers will be used, in compliance with IEC/NEC/PEC standards.
+C. Safety: All panels are designed with proper spacing, earthing, and fault protection per NEC/PEC guidelines, ensuring operational and personnel safety.
+D. Drawings & Documentation: Electrical schematics and general arrangement (GA) drawings shall be provided upon request or with delivery, aligned with NEC/PEC standards.
+E. Testing: An electrical contractor is required to conduct a final testing and inspection protocol prior to commissioning the panel.
+PREPARED & APPROVED : ESTIMATE DEPT. APPROVED : NOTED BY : 
+John Bert B. Bellosillo John Bert B. Bellosillo Engr. Sophia P.  Arpilleda
+Sales Estimator Sales Estimator Finance Officer 
+Contact Details: 0955-098-2427 Contact Details: 0955-098-2427 Cell No:  0977-899-0016
+Any further queries please do not hesitate to call us.
+CONFORMED BY:
+BPC-SALES26 - F001
+Authorized Name & Signature

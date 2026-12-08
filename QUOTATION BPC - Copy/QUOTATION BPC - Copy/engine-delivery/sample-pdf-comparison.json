@@ -1,0 +1,16 @@
+{
+  "panels": 6,
+  "scheduleRows": 26,
+  "fieldsCompared": 208,
+  "matchingFields": 207,
+  "differences": [
+    {
+      "designation": "ELEV",
+      "row": 2,
+      "field": "voltage",
+      "sample": "400V",
+      "workbook": "380V"
+    }
+  ],
+  "sourceRule": "AD21: 1P =>230V; if main400/415=>400V; otherwise G5. ELEV G5/main380 therefore branch380."
+}

@@ -1,0 +1,41 @@
+{
+  "profiles": 7,
+  "layoutModes": 24,
+  "statusAuditRows": 1,
+  "rollback": true,
+  "offlineStatusReadOnly": true,
+  "standardUserDenied": true,
+  "cableSize": {
+    "input": {
+      "component": "body",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 1,
+      "size": {
+        "length": 3000.5
+      },
+      "unit": "",
+      "document_line_id": "40207d4c-6f4f-4447-bd10-fb5fd24fcd3e"
+    },
+    "price": 7899,
+    "used": {
+      "w": 100,
+      "h": 50,
+      "length": 3000.5,
+      "hangerWidth": 40,
+      "hangerHeight": 190
+    }
+  },
+  "consoleErrors": 0
+}

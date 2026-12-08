@@ -1,0 +1,123 @@
+{
+  "scope": "options-and-targeted-boundaries",
+  "cases": 14004,
+  "widths": [
+    49,
+    50,
+    51,
+    74,
+    75,
+    76,
+    99,
+    100,
+    101,
+    149,
+    150,
+    151,
+    199,
+    200,
+    201,
+    249,
+    250,
+    251,
+    299,
+    300,
+    301,
+    349,
+    350,
+    351,
+    399,
+    400,
+    401,
+    449,
+    450,
+    451,
+    499,
+    500,
+    501,
+    549,
+    550,
+    551,
+    599,
+    600,
+    601,
+    649,
+    650,
+    651,
+    699,
+    700,
+    701,
+    749,
+    750,
+    751,
+    799,
+    800,
+    801,
+    849,
+    850,
+    851,
+    899,
+    900,
+    901,
+    949,
+    950,
+    951,
+    999,
+    1000,
+    1001,
+    1049,
+    1050,
+    1051,
+    1099,
+    1100,
+    1101,
+    1149,
+    1150,
+    1151,
+    1199,
+    1200,
+    1201
+  ],
+  "materials": [
+    {
+      "finish": "POWDER COATED FINISHED",
+      "plate": "G.I. 1.5mm ( ga # 16 )"
+    },
+    {
+      "finish": "HAIRLINE FINISHED",
+      "plate": "SUS304 1.5mm ( ga # 16 )"
+    },
+    {
+      "finish": "HOT DIPPED GALVANIZED FINISHED",
+      "plate": "B.I. 1.5mm ( ga # 16 )"
+    },
+    {
+      "finish": "BARE FINISHED",
+      "plate": "G.I. 1.5mm ( ga # 16 )"
+    },
+    {
+      "finish": "BARE FINISHED",
+      "plate": "B.I. 1.5mm ( ga # 16 )"
+    },
+    {
+      "finish": "BARE FINISHED",
+      "plate": "SUS304 1.5mm ( ga # 16 )"
+    }
+  ],
+  "products": [
+    "LADDER",
+    "SOLID BOTTOM, WIREWAY, RACEWAY",
+    "SOLID BOTTOM W/ RUNG"
+  ],
+  "shapes": [
+    "STRAIGHT",
+    "HORIZONTAL ELBOW",
+    "VERTICAL ELBOW",
+    "TEE",
+    "CROSS",
+    "HORIZONTAL ELBOW REDUCER",
+    "VERTICAL ELBOW REDUCER",
+    "STRAIGHT REDUCER"
+  ],
+  "fullCartesianNumericCandidates": 3110400
+}

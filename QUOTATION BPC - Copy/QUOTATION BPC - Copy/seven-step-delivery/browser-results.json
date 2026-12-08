@@ -1,0 +1,32 @@
+{
+  "gridRows": 4,
+  "branchLimit": 18,
+  "unpricedConfirmation": true,
+  "unknownModelBlocked": true,
+  "keyboardNavigation": true,
+  "engineColumnsCompared": 5,
+  "completeCostLines": 54,
+  "responsiveWidths": [
+    360,
+    768,
+    1440
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "headerPersisted": true,
+  "revisionsCreated": 3,
+  "offlineRevisionSynced": true,
+  "comparison": true,
+  "olderRevisionOffersLatest": true,
+  "concurrentConflictNotice": true,
+  "loadLatestAfterConflict": true,
+  "adminPriceClearsWarning": true,
+  "priceListChangeWarning": true,
+  "documentSettings": true,
+  "standardUserNavigation": true,
+  "standardUserOwnRevision": true,
+  "otherUserQuoteDenied": true,
+  "consoleErrors": 0
+}

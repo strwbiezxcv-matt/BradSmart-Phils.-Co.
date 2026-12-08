@@ -1,0 +1,4 @@
+quotes.db*
+*.log
+tools/workbook.json
+tools/expanded-workbook.json

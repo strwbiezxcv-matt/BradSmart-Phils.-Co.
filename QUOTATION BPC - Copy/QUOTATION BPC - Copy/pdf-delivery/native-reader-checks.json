@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "browser": "edge",
+      "file": "fixture-three-types.pdf",
+      "nativeReaderRendered": true,
+      "noLoadError": true,
+      "embedInDom": true
+    },
+    {
+      "browser": "edge",
+      "file": "fixture-45-lines.pdf",
+      "nativeReaderRendered": true,
+      "noLoadError": true,
+      "embedInDom": true
+    },
+    {
+      "browser": "chrome",
+      "file": "fixture-three-types.pdf",
+      "nativeReaderRendered": true,
+      "noLoadError": true,
+      "embedInDom": false
+    },
+    {
+      "browser": "chrome",
+      "file": "fixture-45-lines.pdf",
+      "nativeReaderRendered": true,
+      "noLoadError": true,
+      "embedInDom": false
+    }
+  ],
+  "adobeReader": "Not installed; not tested"
+}

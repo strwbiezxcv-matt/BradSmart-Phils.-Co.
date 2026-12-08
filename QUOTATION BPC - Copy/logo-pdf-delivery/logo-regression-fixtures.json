@@ -1,0 +1,1432 @@
+[
+  {
+    "name": "fixture-three-types",
+    "pageCount": 1,
+    "filename": "BradSmart-Q-2026-TEST.pdf",
+    "quote": {
+      "id": 1,
+      "uuid": "fixture-uuid",
+      "number": "Q-2026-TEST",
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "project": "Panel upgrade — Phase 2",
+      "created_at": "2026-11-12 10:30:00",
+      "author": "Test Engineer",
+      "user_id": 1,
+      "discount_pct": 7.125,
+      "total": 114321.45,
+      "items": [
+        {
+          "pos": 1,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 2,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 3,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "options": {},
+    "beforePageCount": 1,
+    "afterPageCount": 1,
+    "accounting": {
+      "total": 114321.45,
+      "discount": 7.125,
+      "subtotal": 126620,
+      "lines": [
+        {
+          "pos": 1,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 2,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 3,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        }
+      ]
+    },
+    "document": {
+      "reference": "Q-2026-TEST",
+      "revision": 0,
+      "header": {
+        "attn": "",
+        "delivery_address": "",
+        "quotation_of": "",
+        "note": "",
+        "delivery_text": "Delivery shall be made within Fifteen (15) working days from the date of purchase order and receipt of advance payment.",
+        "validity_days": 5,
+        "closing_note": "One Year Warranty / Supply Only"
+      },
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "date": "2026-11-12 10:30:00",
+      "filename": "BradSmart-Q-2026-TEST.pdf"
+    }
+  },
+  {
+    "name": "fixture-45-lines",
+    "pageCount": 4,
+    "filename": "BradSmart-Q-2026-MULTIPAGE.pdf",
+    "quote": {
+      "id": 1,
+      "uuid": "many-lines",
+      "number": "Q-2026-MULTIPAGE",
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "project": "Panel upgrade — Phase 2",
+      "created_at": "2026-11-12 10:30:00",
+      "author": "Test Engineer",
+      "user_id": 1,
+      "discount_pct": 7.125,
+      "total": 114321.45,
+      "items": [
+        {
+          "pos": 1,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification Very long specification "
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 2,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 3,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 4,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 5,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 6,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 7,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 8,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 9,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 10,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 11,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 12,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 13,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 14,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 15,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 16,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 17,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 18,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 19,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 20,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 21,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 22,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 23,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 24,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 25,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 26,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 27,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 28,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 29,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 30,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 31,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 32,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 33,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 34,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 35,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 36,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 37,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 38,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 39,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 40,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 41,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 42,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        },
+        {
+          "pos": 43,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 44,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 45,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "options": {},
+    "beforePageCount": 4,
+    "afterPageCount": 4,
+    "accounting": {
+      "total": 114321.45,
+      "discount": 7.125,
+      "subtotal": 1899300,
+      "lines": [
+        {
+          "pos": 1,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 2,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 3,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 4,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 5,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 6,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 7,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 8,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 9,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 10,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 11,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 12,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 13,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 14,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 15,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 16,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 17,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 18,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 19,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 20,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 21,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 22,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 23,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 24,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 25,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 26,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 27,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 28,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 29,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 30,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 31,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 32,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 33,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 34,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 35,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 36,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 37,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 38,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 39,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 40,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 41,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 42,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        },
+        {
+          "pos": 43,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 44,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 45,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        }
+      ]
+    },
+    "document": {
+      "reference": "Q-2026-MULTIPAGE",
+      "revision": 0,
+      "header": {
+        "attn": "",
+        "delivery_address": "",
+        "quotation_of": "",
+        "note": "",
+        "delivery_text": "Delivery shall be made within Fifteen (15) working days from the date of purchase order and receipt of advance payment.",
+        "validity_days": 5,
+        "closing_note": "One Year Warranty / Supply Only"
+      },
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "date": "2026-11-12 10:30:00",
+      "filename": "BradSmart-Q-2026-MULTIPAGE.pdf"
+    }
+  },
+  {
+    "name": "fixture-provisional",
+    "pageCount": 1,
+    "filename": "BradSmart-PROVISIONAL-offline.pdf",
+    "quote": {
+      "id": 1,
+      "uuid": "offline-1234",
+      "number": null,
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "project": "Panel upgrade — Phase 2",
+      "created_at": "2026-11-12 10:30:00",
+      "author": "Test Engineer",
+      "user_id": 1,
+      "discount_pct": 7.125,
+      "total": 114321.45,
+      "items": [
+        {
+          "pos": 1,
+          "type": "enclosure",
+          "qty": 1,
+          "unit_price": 116555,
+          "input": {
+            "kind": "ENCLOSURE",
+            "nema": "NEMA 12",
+            "h": 2000,
+            "w": 1100,
+            "d": 600,
+            "plate": "G.I. 2.0mm ( ga # 14 )"
+          },
+          "result": {
+            "overhead": 901.23,
+            "markup": 999999,
+            "commission": 888888,
+            "labor": 777777
+          }
+        },
+        {
+          "pos": 2,
+          "type": "specialFab",
+          "qty": 3,
+          "unit_price": 600,
+          "input": {
+            "h": 900,
+            "w": 60,
+            "plate": "G.I. 1.5MM (16)"
+          },
+          "result": {
+            "internal_secret_cost": "DO NOT PRINT"
+          }
+        },
+        {
+          "pos": 3,
+          "type": "panelboard",
+          "qty": 1,
+          "unit_price": 8265,
+          "input": {
+            "rating": "15A-100A",
+            "nema": "NEMA 12",
+            "cubicles": 1,
+            "main": {
+              "model": "EZC100N",
+              "qty": 1,
+              "net": 987654321,
+              "price": 123456789
+            },
+            "branches": [
+              {
+                "model": "EZ9F56363",
+                "qty": 4,
+                "net": 654321
+              }
+            ]
+          }
+        }
+      ],
+      "provisional": true
+    },
+    "options": {
+      "provisional": true
+    },
+    "beforePageCount": 1,
+    "afterPageCount": 1,
+    "accounting": {
+      "total": 114321.45,
+      "discount": 7.125,
+      "subtotal": 126620,
+      "lines": [
+        {
+          "pos": 1,
+          "qty": 1,
+          "unit": 116555,
+          "amount": 116555
+        },
+        {
+          "pos": 2,
+          "qty": 3,
+          "unit": 600,
+          "amount": 1800
+        },
+        {
+          "pos": 3,
+          "qty": 1,
+          "unit": 8265,
+          "amount": 8265
+        }
+      ]
+    },
+    "document": {
+      "reference": "Pending sync",
+      "revision": 0,
+      "header": {
+        "attn": "",
+        "delivery_address": "",
+        "quotation_of": "",
+        "note": "",
+        "delivery_text": "Delivery shall be made within Fifteen (15) working days from the date of purchase order and receipt of advance payment.",
+        "validity_days": 5,
+        "closing_note": "One Year Warranty / Supply Only"
+      },
+      "client": "Núñez & Sons (Electrical) \\ Branch",
+      "date": "2026-11-12 10:30:00",
+      "filename": "BradSmart-PROVISIONAL-offline.pdf"
+    }
+  }
+]

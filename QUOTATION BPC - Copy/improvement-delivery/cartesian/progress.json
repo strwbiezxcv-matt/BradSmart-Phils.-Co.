@@ -1,0 +1,43 @@
+{
+  "cases": 3110400,
+  "mismatches": 0,
+  "complete": true,
+  "workers": {
+    "0": {
+      "worker": 0,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    },
+    "1": {
+      "worker": 1,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    },
+    "2": {
+      "worker": 2,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    },
+    "3": {
+      "worker": 3,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    },
+    "4": {
+      "worker": 4,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    },
+    "5": {
+      "worker": 5,
+      "cases": 518400,
+      "mismatches": 0,
+      "complete": true
+    }
+  }
+}

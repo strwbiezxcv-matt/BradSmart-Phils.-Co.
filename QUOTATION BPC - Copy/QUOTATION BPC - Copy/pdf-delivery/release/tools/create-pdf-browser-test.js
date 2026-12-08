@@ -1,0 +1,6 @@
+const fs=require('node:fs'),path=require('node:path'),original=fs.readFileSync(path.join(__dirname,'../test_browser.js'),'utf8');
+let begin=original.slice(0,original.indexOf(" stage='login page'")).replace('const evaluate=async expression=>{','const evaluate=async expression=>{if(expression.includes("await render"))expression="(async()=>{"+expression+"})()";');
+begin=begin.replace("browser=spawn('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'","browser=spawn(process.env.PDF_TEST_BROWSER||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'");
+begin=begin.replace('let seq=0;const calls=new Map(),errors=[];','let seq=0;const calls=new Map(),errors=[],downloads=[];');
+begin=begin.replace("if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails);", "if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails);if(m.method==='Browser.downloadWillBegin')downloads.push({...m.params,complete:false});if(m.method==='Browser.downloadProgress'&&m.params.state==='completed'){const d=downloads.find(d=>d.guid===m.params.guid);if(d)d.complete=true;}");
+fs.writeFileSync(path.join(__dirname,'../test_pdf_browser.js'),begin+fs.readFileSync(path.join(__dirname,'pdf-browser-body.txt'),'utf8')+original.slice(original.indexOf('})().catch')));

@@ -1,0 +1,2954 @@
+[
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|TEE|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|TEE|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|TEE|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|TEE|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|TEE|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|CROSS|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|CROSS|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|CROSS|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|CROSS|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|CROSS|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|HORIZONTAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|VERTICAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "LADDER",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "LADDER",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "LADDER",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "LADDER",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|LADDER|STRAIGHT REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "LADDER",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|TEE|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|TEE|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|TEE|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|TEE|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|TEE|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|CROSS|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|CROSS|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|CROSS|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|CROSS|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|CROSS|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|HORIZONTAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|VERTICAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM, WIREWAY, RACEWAY|STRAIGHT REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM, WIREWAY, RACEWAY",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|TEE|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|TEE|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|TEE|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|TEE|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|TEE|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "TEE",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|CROSS|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|CROSS|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|CROSS|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|CROSS|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|CROSS|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "CROSS",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|HORIZONTAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "HORIZONTAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|VERTICAL ELBOW REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "VERTICAL ELBOW REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT REDUCER|cover",
+    "input": {
+      "component": "cover",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": "",
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {}
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT REDUCER|connector",
+    "input": {
+      "component": "connector",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT REDUCER|hanger",
+    "input": {
+      "component": "hanger",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT REDUCER|endCap",
+    "input": {
+      "component": "endCap",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": 100,
+      "h": 50,
+      "length": 2440,
+      "hangerWidth": "",
+      "hangerHeight": "",
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  },
+  {
+    "kind": "cable",
+    "selectedOnly": true,
+    "id": "CABLE COMPONENT|SOLID BOTTOM W/ RUNG|STRAIGHT REDUCER|stopper",
+    "input": {
+      "component": "stopper",
+      "product": "SOLID BOTTOM W/ RUNG",
+      "shape": "STRAIGHT REDUCER",
+      "finish": "POWDER COATED FINISHED",
+      "cover": "W/ COVER",
+      "plate": "G.I. 1.3mm (  ga # 16 )",
+      "separator": "SEPARATOR",
+      "construction": "PERFORATED",
+      "w": "",
+      "h": "",
+      "length": 2440,
+      "hangerWidth": 40,
+      "hangerHeight": 190,
+      "stopper": "STOPPER",
+      "batchQty": 0,
+      "size": {
+        "length": ""
+      }
+    }
+  }
+]

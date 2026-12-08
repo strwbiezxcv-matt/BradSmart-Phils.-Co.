@@ -1,0 +1,218 @@
+{
+    "source":  {
+                   "file":  "STANDARD.xlsx",
+                   "sha256":  "d47aaa5a5065c1b0db919a5cef6e26f3ca4b1d0c13e02c93499b44dd911c2a6d"
+               },
+    "families":  [
+                     {
+                         "family":  "MCB 63AF",
+                         "slug":  "mcb-63af",
+                         "figures":  [
+                                         {
+                                             "number":  1,
+                                             "caption":  "Top enclosure to main breaker lugs",
+                                             "path":  "/standard/mcb-63af/fig1.png",
+                                             "sha256":  "b7d32c5f4fd086620e604c7e396661f41790da1cd3049868b1b8068fb6f8ef31"
+                                         },
+                                         {
+                                             "number":  2,
+                                             "caption":  "Side enclosure to branch breaker lugs",
+                                             "path":  "/standard/mcb-63af/fig2.png",
+                                             "sha256":  "93964f96b42671a67715872e9c239997157b3e5f7c96a562763f86a68c4caee6"
+                                         },
+                                         {
+                                             "number":  3,
+                                             "caption":  "Main busbar extension and clearance to grounding busbar",
+                                             "path":  "/standard/mcb-63af/fig3.png",
+                                             "sha256":  "40569c39cb96ca725f5a5b4c6a2926a4a9d8bb78ef70efbaa1165ef8a05d0f89"
+                                         },
+                                         {
+                                             "number":  4,
+                                             "caption":  "Grounding busbar to bottom of enclosure",
+                                             "path":  "/standard/mcb-63af/fig4.png",
+                                             "sha256":  "bc96d99bf7d41054ad0269bc56f3197d03cd892127a8b01837c27f0ac0057210"
+                                         },
+                                         {
+                                             "number":  5,
+                                             "caption":  "Main breaker load side to first branch breaker",
+                                             "path":  "/standard/mcb-63af/fig5.png",
+                                             "sha256":  "de5d04fc6f9e790494c1bb38c8bbd8069bb6042f2bbc3fc415c6350dd2ddc0a8"
+                                         },
+                                         {
+                                             "number":  6,
+                                             "caption":  "Main breaker side offset and branch breaker spacing",
+                                             "path":  "/standard/mcb-63af/fig6.png",
+                                             "sha256":  "480655eb3014c5b863ea109957b1cff2c663fa1034a9b4868a75d38a0e88c824"
+                                         }
+                                     ]
+                     },
+                     {
+                         "family":  "MCB 125AF",
+                         "slug":  "mcb-125af",
+                         "figures":  [
+                                         {
+                                             "number":  1,
+                                             "caption":  "Top enclosure to main breaker lugs",
+                                             "path":  "/standard/mcb-125af/fig1.png",
+                                             "sha256":  "7cd191e60154a69417702129dfa91fbe7b1827afcb468af03efaae343459e877"
+                                         },
+                                         {
+                                             "number":  2,
+                                             "caption":  "Side enclosure to branch breaker lugs",
+                                             "path":  "/standard/mcb-125af/fig2.png",
+                                             "sha256":  "a9c825537c8c3e07800a0ed4e82de305ea5048692fe5e9fb0009f1e047846fdf"
+                                         },
+                                         {
+                                             "number":  3,
+                                             "caption":  "Main busbar extension and clearance to grounding busbar",
+                                             "path":  "/standard/mcb-125af/fig3.png",
+                                             "sha256":  "0e7e0a0bd96a2f1af2d5fa023becef3b698093b195c48a95341f0e16049cabd3"
+                                         },
+                                         {
+                                             "number":  4,
+                                             "caption":  "Grounding busbar to bottom of enclosure",
+                                             "path":  "/standard/mcb-125af/fig4.png",
+                                             "sha256":  "84d43de2c17411f601f4badef1ae6bc4747fbff9539ef169a4a864f7112be8a6"
+                                         },
+                                         {
+                                             "number":  5,
+                                             "caption":  "Main breaker load side to first branch breaker",
+                                             "path":  "/standard/mcb-125af/fig5.png",
+                                             "sha256":  "d037b4ed4e91d14e51a7570dfaf4841d1f3ef38fedb49644711b73ef691ef78d"
+                                         },
+                                         {
+                                             "number":  6,
+                                             "caption":  "Main breaker side offset and branch breaker spacing",
+                                             "path":  "/standard/mcb-125af/fig6.png",
+                                             "sha256":  "d46157a48e6f1358b130700850592b7a56971a30793ac502cacdf109a394dcb7"
+                                         }
+                                     ]
+                     },
+                     {
+                         "family":  "MCCB 100AF",
+                         "slug":  "mccb-100af",
+                         "figures":  [
+                                         {
+                                             "number":  1,
+                                             "caption":  "Top enclosure to main breaker lugs",
+                                             "path":  "/standard/mccb-100af/fig1.png",
+                                             "sha256":  "4858834f53a0c5847a30f51fb90a3b105b190da3cec5d03878eeb44409c52735"
+                                         },
+                                         {
+                                             "number":  2,
+                                             "caption":  "Side enclosure to branch breaker lugs",
+                                             "path":  "/standard/mccb-100af/fig2.png",
+                                             "sha256":  "a639663972de3a95d5931f9b837acebe98541cf1fe2b844471e760ee538f86ed"
+                                         },
+                                         {
+                                             "number":  3,
+                                             "caption":  "Main busbar extension and clearance to grounding busbar",
+                                             "path":  "/standard/mccb-100af/fig3.png",
+                                             "sha256":  "94722cd87cddacd691572d1a8486332677c8130e837d82e00f0f9209dc280e42"
+                                         },
+                                         {
+                                             "number":  4,
+                                             "caption":  "Grounding busbar to bottom of enclosure",
+                                             "path":  "/standard/mccb-100af/fig4.png",
+                                             "sha256":  "45e2fe5c973cbf0363e9d3705ef923a0e39466f046a51e6dab0aa1ba984fbbc6"
+                                         },
+                                         {
+                                             "number":  5,
+                                             "caption":  "Main breaker load side to first branch breaker",
+                                             "path":  "/standard/mccb-100af/fig5.png",
+                                             "sha256":  "a3869569c9635d60e3d520084b1914d30b241cb0a30f975f6d0ffd09f3c9558e"
+                                         },
+                                         {
+                                             "number":  6,
+                                             "caption":  "Main breaker side offset and branch breaker spacing",
+                                             "path":  "/standard/mccb-100af/fig6.png",
+                                             "sha256":  "70c1c6c2df3840d1863024a14333844e16a7d4503a5ca81376710d959d0db0fe"
+                                         }
+                                     ]
+                     },
+                     {
+                         "family":  "MCCB 250AF",
+                         "slug":  "mccb-250af",
+                         "figures":  [
+                                         {
+                                             "number":  1,
+                                             "caption":  "Top enclosure to main breaker lugs",
+                                             "path":  "/standard/mccb-250af/fig1.png",
+                                             "sha256":  "2a074400938f66d54ba3f3608236b9873eb5419bc1d6b76de6f88b72fac593d9"
+                                         },
+                                         {
+                                             "number":  2,
+                                             "caption":  "Side enclosure to branch breaker lugs",
+                                             "path":  "/standard/mccb-250af/fig2.png",
+                                             "sha256":  "328b302323f1930385980b06c514051de1933798d9161a2a39744b92b39890e8"
+                                         },
+                                         {
+                                             "number":  3,
+                                             "caption":  "Main busbar extension and clearance to grounding busbar",
+                                             "path":  "/standard/mccb-250af/fig3.png",
+                                             "sha256":  "1a1d9a6cc85617b9f3d5ac7340247fe2510276b16897f93568f1bf129f80744c"
+                                         },
+                                         {
+                                             "number":  4,
+                                             "caption":  "Grounding busbar to bottom of enclosure",
+                                             "path":  "/standard/mccb-250af/fig4.png",
+                                             "sha256":  "d690963d235707943abb7083215f887e234b1b8c3aa49179d605562fb21abb6f"
+                                         },
+                                         {
+                                             "number":  5,
+                                             "caption":  "Main breaker load side to first branch breaker",
+                                             "path":  "/standard/mccb-250af/fig5.png",
+                                             "sha256":  "c909c95414110016aa1e4d2d8df9e52fa95bc37ccdc843b1eadce39204628758"
+                                         },
+                                         {
+                                             "number":  6,
+                                             "caption":  "Main breaker side offset and branch breaker spacing",
+                                             "path":  "/standard/mccb-250af/fig6.png",
+                                             "sha256":  "4fec8a40aab39effa6c44d512cac65053925bde6a2df58bff2d4cf6f55b4f8bb"
+                                         }
+                                     ]
+                     },
+                     {
+                         "family":  "MCCB 300-630AF",
+                         "slug":  "mccb-300-630af",
+                         "figures":  [
+                                         {
+                                             "number":  1,
+                                             "caption":  "Top enclosure to main breaker lugs",
+                                             "path":  "/standard/mccb-300-630af/fig1.png",
+                                             "sha256":  "4c4f8df6dce5220e20e872f0b3849594407bc7205d68f65198bd717bf416f9a5"
+                                         },
+                                         {
+                                             "number":  2,
+                                             "caption":  "Side enclosure to branch breaker lugs",
+                                             "path":  "/standard/mccb-300-630af/fig2.png",
+                                             "sha256":  "3eb33c42f8a528797afddd499616aef55c49b750cb415b3eab2fe223c3f44969"
+                                         },
+                                         {
+                                             "number":  3,
+                                             "caption":  "Main busbar extension and clearance to grounding busbar",
+                                             "path":  "/standard/mccb-300-630af/fig3.png",
+                                             "sha256":  "57009897810616ec537b0b3f0ebae02b001b3949294c50eae20522d916a069a2"
+                                         },
+                                         {
+                                             "number":  4,
+                                             "caption":  "Grounding busbar to bottom of enclosure",
+                                             "path":  "/standard/mccb-300-630af/fig4.png",
+                                             "sha256":  "70066524fcba5d3225b16eeaeadae745e9008df04c333c6c7da4b7a6638b6cf7"
+                                         },
+                                         {
+                                             "number":  5,
+                                             "caption":  "Main breaker load side to first branch breaker",
+                                             "path":  "/standard/mccb-300-630af/fig5.png",
+                                             "sha256":  "49f0f4e9417ee0f082ba0b6dc9f1fdd80f3934664add661eb9db41a9c1305d92"
+                                         },
+                                         {
+                                             "number":  6,
+                                             "caption":  "Main breaker side offset and branch breaker spacing",
+                                             "path":  "/standard/mccb-300-630af/fig6.png",
+                                             "sha256":  "e91670686a01abad110dd95d65d2697e8e9b004e5b8a93f442ddede9c2e14599"
+                                         }
+                                     ]
+                     }
+                 ]
+}

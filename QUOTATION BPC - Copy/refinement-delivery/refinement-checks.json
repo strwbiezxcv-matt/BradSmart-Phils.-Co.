@@ -1,0 +1,27 @@
+{
+  "modes": 24,
+  "viewRows": 6,
+  "dimensionsPopulated": true,
+  "existingQuotesOpen": true,
+  "allowedAnimationProperties": [
+    "transform",
+    "opacity",
+    "transform",
+    "opacity",
+    "opacity",
+    "opacity",
+    "transform",
+    "opacity",
+    "transform",
+    "opacity",
+    "opacity",
+    "opacity",
+    "transform",
+    "opacity",
+    "transform",
+    "opacity",
+    "opacity",
+    "opacity"
+  ],
+  "consoleErrors": 0
+}

@@ -1,0 +1,8 @@
+{
+  "cases": 14004,
+  "comparisons": 181350,
+  "expectedErrors": 54,
+  "mismatches": 0,
+  "worstRelativeDifference": 0,
+  "firstMismatches": []
+}

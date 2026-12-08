@@ -1,0 +1,48 @@
+[
+  {
+    "name": "browser-saved-success",
+    "pages": 1,
+    "storedValuesMatch": true,
+    "approvedTemplate": true
+  },
+  {
+    "name": "browser-history",
+    "pages": 1,
+    "storedValuesMatch": true,
+    "approvedTemplate": true
+  },
+  {
+    "name": "browser-saved-offline",
+    "pages": 1,
+    "storedValuesMatch": true,
+    "approvedTemplate": true
+  },
+  {
+    "name": "browser-saved-network-fallback",
+    "pages": 1,
+    "storedValuesMatch": true,
+    "approvedTemplate": true
+  },
+  {
+    "name": "browser-synced",
+    "pages": 1,
+    "storedValuesMatch": true,
+    "approvedTemplate": true
+  },
+  {
+    "name": "browser-provisional",
+    "provisional": true,
+    "previewPrice": 104025
+  },
+  {
+    "name": "browser-provisional-after-reload",
+    "provisional": true,
+    "previewPrice": 104025
+  },
+  {
+    "name": "browser-provisional-revision",
+    "provisional": true,
+    "anticipatedRevision": 1,
+    "previewPrice": 104025
+  }
+]

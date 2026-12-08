@@ -1,0 +1,53 @@
+{
+  "browser": "edge",
+  "modes": 24,
+  "downloads": [
+    {
+      "filename": "BradSmart-BPC2026-J439.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-BPC2026-J439.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-BPC2026-J439.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-BPC2026-J439.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-PROVISIONAL-693e336d.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-PROVISIONAL-693e336d.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-BPC2026-J440.pdf",
+      "complete": true
+    },
+    {
+      "filename": "BradSmart-PROVISIONAL-318755a5.pdf",
+      "complete": true
+    }
+  ],
+  "savedPrices": [
+    116555,
+    600,
+    8265
+  ],
+  "savedTotal": 117598.33,
+  "offlineServerPrice": 104025,
+  "otherUserDenied": true,
+  "consoleErrors": 0,
+  "reader": {
+    "title": "",
+    "url": "file:///C:/Users/jramv/OneDrive/Desktop/QUOTATION%20BPC%20-%20Copy/pdf-delivery/browser-saved-success.pdf",
+    "embed": true,
+    "text": ""
+  }
+}

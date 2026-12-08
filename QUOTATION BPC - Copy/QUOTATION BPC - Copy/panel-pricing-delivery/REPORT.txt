@@ -1,0 +1,244 @@
+BradSmart Phils. Co. — panel pricing and calculation details
+Verified 29 November 2026 (Asia/Manila).
+
+The screenshot showed workbook references such as BRADSMART!C12, rather than a
+product named bradsmartic/bradsmartie. Those references are no longer visible in
+Calculation details. The exact source remains hidden in result.breakdown[].source
+and data-cost-line for tests; no costing details were added to customer output.
+
+Divergence report (current source locations):
+public/modules/breaker-rows.js:10 and :56 formerly changed blank CB PCS to 1.
+public/modules/breaker-grid.js formerly displayed 1 for blank selected rows and
+finishGridQuantity formerly wrote 1 on blur (now a compatibility no-op at :97).
+The old rowIssue rejected explicit zero. Browser-before.json records blanks at
+PHP 28,050 and zeros as an error; both must instead price at PHP 24,855.
+public/workbook-calculators.js:28 rejected zero quantities; it now permits zero
+for panel rows and fixes main quantity at 1. Gutter validation is preserved.
+public/app.js save validation rejected zero branches; it now accepts zero on
+panels, retaining positive assembly quantities and all other item checks.
+server-extensions.js:106 independently rejected zero on the document save path.
+That shared validator now permits zero panel branches; :125-128 normalizes absent
+branch quantities before the existing authoritative catalog/re-pricing path.
+This narrowly required server helper correction changes no endpoint definition,
+authentication, role check, schema, SQL, audit, idempotency, revision or PDF layout.
+See server-validation.diff for the complete server change.
+
+There was no second multiplication or catalog net/pole/busbar/lug mapping bug in
+the captured priced cases. Models resolve to catalog rows; POLE remains read-only.
+The catalog main net is 2633.6861000000004 rather than the fixture's typed 2633.69;
+intermediate values consequently differ by less than PHP 0.05, with identical final
+prices. The fixture tests deliberately retain the supplied typed net values.
+The line quantity is labelled Number of panels (assemblies); breaker quantity is
+CB PCS. Unit price is for one panel. Three assemblies at PHP 56,815 save at
+PHP 170,445 and retain that unit price and assembly count through revision.
+
+Labor finding: the supplied current workbook data already contains
+BRADSMART AY15:AY21 = 0.4*(E47+E50), and every rating already used these formulas.
+All eight high-rating fixture cases matched before changes. No labor formula was
+changed. The historical DEFAULT_CFG.pnl.laborBig value 0.28 is unused and retained
+for configuration compatibility; it does not participate in these calculations.
+
+Calculation details are read only from the new engine breakdown metadata, with
+Description / Quantity / Unit cost / Amount, grouped in display order. Material
+areas and dimensions use physical units rather than peso amounts. Zero values
+display a dash; very small per-area rates retain precision so they do not appear
+as PHP 0.00. Source cost lines and prices remain numerically unchanged. Breaker,
+busbar and lug rows are shown individually, including selected zero-quantity rows.
+Workbook quantities per cubicle are retained; notes identify amounts that include
+cubicle multiplication. The first selected branch still affects sizing at zero
+quantity. Main quantity remains 1. No pricing arithmetic is implemented in the UI.
+Existing CSS is untouched apart from appended rules for this details table.
+The service-worker version is bumped so offline clients receive the correction.
+
+Verification:
+PASS test_engine.js (process exit 0)
+PASS ENC area got 8737000 excel 8737000
+PASS ENC F36 grand got 35471.75782768073 excel 35471.75782768073
+PASS ENC F41 got 81585.04300366569 excel 81585.04300366569
+PASS ENC selling F42 got 116550.06143380814 excel 116550.06143380814
+PASS ENC K9 got 116555 excel 116555
+PASS PB area got 2806800 excel 2806800
+PASS PB F36 got 4660.54548542596 excel 4660.54548542596
+PASS PB F44 got 16846.531115193666 excel 16846.531115193666
+PASS PB K12 got 16850 excel 16850
+PASS SF total C16 got 461.34987229239454 excel 461.34987229239454
+PASS SF C17 got 600 excel 600
+PASS LINE ceil(154.1058*1.3,5) got 205 excel 205
+PASS PNL H got 350 excel 350
+PASS PNL W got 240 excel 240
+PASS PNL D got 90 excel 90
+PASS PNL area got 498200 excel 498200
+PASS PNL E45 got 2402.97088 excel 2402.97088
+PASS PNL E56 labor got 1119.5117865606019 excel 1119.5117865606019
+PASS PNL markup got 419.8169199602257 excel 419.8169199602257
+PASS PNL E59 got 8263.063186518728 excel 8263.063186518728
+PASS PNL L12 got 8265 excel 8265
+
+ALL MATCH
+PASS test_panel_pricing.js (process exit 0)
+{
+  "cases": 32,
+  "comparisons": 512,
+  "mismatches": 0,
+  "worstRelativeDifference": 2.69409882667069e-16,
+  "screenshotPrices": [
+    24855,
+    28050,
+    41790,
+    56815
+  ]
+}
+PASS test_panel_pricing_source.js (process exit 0)
+{
+  cases: 36,
+  comparisons: 4730,
+  mismatches: 0,
+  worstRelativeDifference: 4.224053971603512e-16
+}
+PASS test_api.js (process exit 0)
+37 API assertions passed
+PASS test_workbook.js (process exit 0)
+Cached formula cells skipped: []
+Matrix errors: []
+4367 workbook assertions passed
+PASS test_detail_contract.js (process exit 0)
+822 cases: 43771 complete detail rows and 1639 source subtotal groups; purity, unpriced schedule and 18-row limit passed.
+PASS test_existing_calculator_outputs.js (process exit 0)
+822 baseline calculator cases verify 143640 scalar/string/array values; 4 explicitly approved NEMA4X cases correct 28 dependent outputs; all other values unchanged.
+PASS test_pdf.js (process exit 0)
+92 PDF writer assertions passed; three-type, multi-page and provisional fixtures written.
+PASS tools/panel-scope-browser.js (process exit 0)
+PASS: â‚±24,855.00  / â‚±24,855.00  / â‚±28,050.00  / â‚±41,790.00  / â‚±56,815.00
+
+Fresh LibreOffice source verification: 36 cases, 4730 comparisons, zero mismatches; worst relative difference 4.224053971603512e-16.
+Source SHA-256: 72dc368f048b383c600d0c69b90a2a5ce224a786926ca75cf23b1dff6fd5acaf
+
+Browser cases (blank case is additional to the four supplied cases):
+CB PCS | browser unit | server unit | before-rounding (catalog nets)
+['', '', ''] | 24855 | 24855 | 24853.615918027674
+[0, 0, 0] | 24855 | 24855 | 24853.615918027674
+[1, 1, 1] | 28050 | 28050 | 28049.612737506304
+[5, 5, 6] | 41790 | 41790 | 41786.51442191373
+[10, 10, 10] | 56815 | 56815 | 56813.584112814024
+
+Supplied oracle final-price table; all 512 fields pass relative 1e-9 and final prices are identical:
+Case | Rating | NEMA | Cubicles | Workbook | Engine
+1 | 15A-100A | NEMA 12 | 1 | 24855 | 24855
+2 | 15A-100A | NEMA 12 | 1 | 28050 | 28050
+3 | 15A-100A | NEMA 12 | 1 | 41790 | 41790
+4 | 15A-100A | NEMA 12 | 1 | 56815 | 56815
+5 | 15A-100A | NEMA 12 | 1 | 46415 | 46415
+6 | 15A-100A | NEMA 12 | 2 | 75760 | 75760
+7 | 15A-100A | NEMA 3R | 1 | 48560 | 48560
+8 | 15A-100A | NEMA 3R | 2 | 80050 | 80050
+9 | 125A-250A | NEMA 12 | 1 | 48960 | 48960
+10 | 125A-250A | NEMA 12 | 2 | 78930 | 78930
+11 | 125A-250A | NEMA 3R | 1 | 51105 | 51105
+12 | 125A-250A | NEMA 3R | 2 | 83225 | 83225
+13 | 300A-400A | NEMA 12 | 1 | 55175 | 55175
+14 | 300A-400A | NEMA 12 | 2 | 89970 | 89970
+15 | 300A-400A | NEMA 3R | 1 | 58630 | 58630
+16 | 300A-400A | NEMA 3R | 2 | 96875 | 96875
+17 | 500A-600A | NEMA 12 | 1 | 59405 | 59405
+18 | 500A-600A | NEMA 12 | 2 | 98430 | 98430
+19 | 500A-600A | NEMA 3R | 1 | 63830 | 63830
+20 | 500A-600A | NEMA 3R | 2 | 107280 | 107280
+21 | 700A-1600A | NEMA 12 | 1 | 126165 | 126165
+22 | 700A-1600A | NEMA 12 | 2 | 247935 | 247935
+23 | 700A-1600A | NEMA 3R | 1 | 135000 | 135000
+24 | 700A-1600A | NEMA 3R | 2 | 267085 | 267085
+25 | 2000A-3200A | NEMA 12 | 1 | 169085 | 169085
+26 | 2000A-3200A | NEMA 12 | 2 | 314010 | 314010
+27 | 2000A-3200A | NEMA 3R | 1 | 176085 | 176085
+28 | 2000A-3200A | NEMA 3R | 2 | 329185 | 329185
+29 | 4000A-6000A | NEMA 12 | 1 | 180995 | 180995
+30 | 4000A-6000A | NEMA 12 | 2 | 339740 | 339740
+31 | 4000A-6000A | NEMA 3R | 1 | 189505 | 189505
+32 | 4000A-6000A | NEMA 3R | 2 | 358195 | 358195
+
+All 512 expected/actual fields and differences are in oracle-results.json. Fresh
+LibreOffice values for individual source cells are in source-oracle.json. Both
+files contain complete numeric evidence, not engine-derived expected values.
+
+Modified files:
+public/app.js
+public/engine.js
+public/workbook-calculators.js
+public/modules/breaker-rows.js
+public/modules/breaker-grid.js
+public/modules/item-cards.js
+public/style.css
+public/sw.js
+server-extensions.js
+test_dynamic_grid_browser.js
+
+New source/test files:
+fixtures/panel-workbook-oracle.json
+test_panel_pricing.js
+test_panel_pricing_source.js
+tools/panel-scope-browser.js
+tools/panel-browser-harness.js
+tools/panel-playwright-harness.js
+tools/prepare-panel-playwright.py
+tools/run-panel-checks.js
+tools/package-panel-pricing.py
+
+Unchanged files checked against the pre-edit fingerprint:
+public/brand.jpg
+public/brand.js
+public/brand.svg
+public/breaker-source.js
+public/describe-item.js
+public/document-defaults.js
+public/icon.svg
+public/index.html
+public/manifest.webmanifest
+public/motion.js
+public/pdf-layout.js
+public/pdf.js
+public/quote-status-config.js
+public/ui.js
+public/workbook-data.js
+public/workbook-runtime.js
+public/modules/api.js
+public/modules/document-settings.js
+public/modules/fields.js
+public/modules/format.js
+public/modules/item-description.js
+public/modules/products.js
+public/modules/quotation-header.js
+public/modules/quotation-views.js
+public/modules/state.js
+public/modules/status.js
+public/modules/ui-hooks.js
+public/modules/validation.js
+public/modules/views.js
+server.js
+seed.json
+package.json
+migrate.js
+
+Reproduce with Node 22.13+ (no npm install for the application):
+node tools/run-panel-checks.js
+For Playwright, run python tools/prepare-panel-playwright.py, then
+node tools/run-panel-checks.js --browser. Playwright Core is test-only in TEMP;
+it uses the existing Edge installation. PLAYWRIGHT_CORE may point to another
+installed Playwright Core package. No application dependency or lockfile changed.
+The baseline capture used the existing Edge DevTools harness; the final grid,
+focus, save/revision, zero-quantity and details checks used real Playwright Core.
+Original source Excel file is read only. Fresh oracle generation uses a private
+copy with tools/details-oracle.py:
+"C:/Program Files/LibreOffice/program/python.exe" tools/details-oracle.py "C:/path/to/playground sample.xlsx" panel-pricing-delivery/source-inputs.json panel-pricing-delivery/source-oracle.json
+Then node test_panel_pricing_source.js.
+The workbook may be open in Excel; copying it first with shared read access avoids
+exclusive-lock errors. The workbook fingerprint above must match your source.
+
+All browser/server tests use temporary databases and profiles. The live quotes.db
+was not migrated or edited. No schema, original server.js, pricing-data tables,
+seed.json, workbook-runtime.js, customer descriptions or PDF layout were changed.
+Old dynamic-grid test assertions requiring blank=1 were updated to the requested
+blank=0 rule; its intentionally priced branches now explicitly enter CB PCS=1.
+The full long-running historical dynamic-grid browser suite was not rerun; the
+new focused Playwright suite covers the changed behavior and saving/revisions.
+No open pricing question remains. Restart the running server and reload the app
+to load the shared engine correction and updated offline assets.
